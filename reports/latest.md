@@ -8,7 +8,7 @@ Languages: <a href="#zh-cn">简体中文</a> · <a href="#english">English</a>
 
 ## 简体中文
 
-生成时间：`2026-12-07T11:45:43.557034+00:00`
+生成时间：`2026-12-08T13:25:02.089958+00:00`
 
 面向 AI agent skills、MCP servers、prompts 和 agent-native developer tools 的每日 GitHub 雷达。
 
@@ -16,38 +16,38 @@ Languages: <a href="#zh-cn">简体中文</a> · <a href="#english">English</a>
 
 | 排名 | 仓库 | 分数 | 阶段 | Stars | 信号 | 构建角度 |
 |---:|---|---:|---|---:|---|---|
-| 1 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 90.7 | build-now | 123185 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
-| 2 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 90.1 | build-now | 48272 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
-| 3 | [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 90.0 | build-now | 2081 | 已有大受众，近期活跃 | 构建 MCP registry、security checker、config generator 或 compatibility layer。 |
-| 4 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 88.7 | build-now | 64888 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
-| 5 | [qybaihe/bla](https://github.com/qybaihe/bla) | 88.1 | build-now | 8426 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
-| 6 | [Nanako0129/sepia](https://github.com/Nanako0129/sepia) | 86.8 | build-now | 4052 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
-| 7 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 83.6 | build-now | 14884 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
+| 1 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 90.6 | build-now | 123472 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
+| 2 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 90.4 | build-now | 48278 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
+| 3 | [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 90.0 | build-now | 2172 | 已有大受众，近期活跃 | 构建 MCP registry、security checker、config generator 或 compatibility layer。 |
+| 4 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 88.6 | build-now | 65124 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
+| 5 | [Nanako0129/sepia](https://github.com/Nanako0129/sepia) | 86.7 | build-now | 4067 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
+| 6 | [qybaihe/bla](https://github.com/qybaihe/bla) | 85.9 | build-now | 8500 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
+| 7 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 83.6 | build-now | 15132 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
 | 8 | [getsentry/MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) | 82.8 | build-now | 6631 | 已有大受众，近期活跃 | 构建 MCP registry、security checker、config generator 或 compatibility layer。 |
-| 9 | [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) | 82.8 | build-now | 11885 | 已有大受众，近期活跃 | 构建 MCP registry、security checker、config generator 或 compatibility layer。 |
-| 10 | [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 82.3 | build-now | 19617 | 已有大受众，近期活跃 | 构建 MCP registry、security checker、config generator 或 compatibility layer。 |
-| 11 | [samugit83/redamon](https://github.com/samugit83/redamon) | 81.7 | build-now | 3650 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
-| 12 | [AMAP-ML/LongHorizon-Harness](https://github.com/AMAP-ML/LongHorizon-Harness) | 81.4 | build-now | 1916 | 已有大受众，近期活跃 | 构建带 JSON 输出、示例和确定性工作流的 agent-native CLI wrapper。 |
-| 13 | [raullenchai/Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) | 81.2 | build-now | 4238 | 已有大受众，近期活跃 | 构建 MCP registry、security checker、config generator 或 compatibility layer。 |
-| 14 | [1llu50ry/Decompile](https://github.com/1llu50ry/Decompile) | 81.1 | build-now | 643 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
-| 15 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 81.0 | build-now | 317960 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
-| 16 | [repoprompt/repoprompt-ce](https://github.com/repoprompt/repoprompt-ce) | 80.3 | build-now | 1005 | 已有大受众，近期活跃 | 构建 MCP registry、security checker、config generator 或 compatibility layer。 |
-| 17 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 80.0 | build-now | 86211 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
-| 18 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 79.2 | probe-this-week | 50974 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
-| 19 | [moltis-org/moltis](https://github.com/moltis-org/moltis) | 78.0 | probe-this-week | 2998 | 已有大受众，近期活跃 | 构建 MCP registry、security checker、config generator 或 compatibility layer。 |
-| 20 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 77.9 | probe-this-week | 86048 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
-| 21 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 77.2 | probe-this-week | 48750 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
-| 22 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 77.0 | probe-this-week | 104840 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
-| 23 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 77.0 | probe-this-week | 81662 | 已有大受众，近期活跃 | 构建 MCP registry、security checker、config generator 或 compatibility layer。 |
-| 24 | [microsoft/intelligent-terminal](https://github.com/microsoft/intelligent-terminal) | 76.5 | probe-this-week | 2319 | 已有大受众，近期活跃 | 构建带 JSON 输出、示例和确定性工作流的 agent-native CLI wrapper。 |
-| 25 | [blader/humanizer](https://github.com/blader/humanizer) | 76.2 | probe-this-week | 77874 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
+| 9 | [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) | 82.8 | build-now | 11896 | 已有大受众，近期活跃 | 构建 MCP registry、security checker、config generator 或 compatibility layer。 |
+| 10 | [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 82.3 | build-now | 19811 | 已有大受众，近期活跃 | 构建 MCP registry、security checker、config generator 或 compatibility layer。 |
+| 11 | [raullenchai/Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) | 82.0 | build-now | 4244 | 已有大受众，近期活跃 | 构建 MCP registry、security checker、config generator 或 compatibility layer。 |
+| 12 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 81.8 | build-now | 81719 | 已有大受众，近期活跃 | 构建 MCP registry、security checker、config generator 或 compatibility layer。 |
+| 13 | [samugit83/redamon](https://github.com/samugit83/redamon) | 81.6 | build-now | 3667 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
+| 14 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 81.5 | build-now | 51094 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
+| 15 | [AMAP-ML/LongHorizon-Harness](https://github.com/AMAP-ML/LongHorizon-Harness) | 81.3 | build-now | 1919 | 已有大受众，近期活跃 | 构建带 JSON 输出、示例和确定性工作流的 agent-native CLI wrapper。 |
+| 16 | [1llu50ry/Decompile](https://github.com/1llu50ry/Decompile) | 81.1 | build-now | 645 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
+| 17 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 81.0 | build-now | 319048 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
+| 18 | [moltis-org/moltis](https://github.com/moltis-org/moltis) | 81.0 | build-now | 2998 | 已有大受众，近期活跃 | 构建 MCP registry、security checker、config generator 或 compatibility layer。 |
+| 19 | [repoprompt/repoprompt-ce](https://github.com/repoprompt/repoprompt-ce) | 80.3 | build-now | 1005 | 已有大受众，近期活跃 | 构建 MCP registry、security checker、config generator 或 compatibility layer。 |
+| 20 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 80.0 | build-now | 86258 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
+| 21 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 77.1 | probe-this-week | 48756 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
+| 22 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 77.0 | probe-this-week | 86319 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
+| 23 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 77.0 | probe-this-week | 106144 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
+| 24 | [microsoft/intelligent-terminal](https://github.com/microsoft/intelligent-terminal) | 76.8 | probe-this-week | 2334 | 已有大受众，近期活跃 | 构建带 JSON 输出、示例和确定性工作流的 agent-native CLI wrapper。 |
+| 25 | [blader/humanizer](https://github.com/blader/humanizer) | 76.2 | probe-this-week | 78267 | 已有大受众，近期活跃 | 围绕该生态构建跨 agent skill index、installer 或质量 benchmark。 |
 
 ### 构建简报
 
 #### addyosmani/agent-skills
 
 - URL: https://github.com/addyosmani/agent-skills
-- Score: 90.7 (build-now)
+- Score: 90.6 (build-now)
 - 为什么现在值得看：已有大受众，近期活跃，stars/day 代理指标强，issue 讨论显示需求，生态具备扩展形态，生态仍新，存在空位，饱和风险高
 - 构建角度：围绕该生态构建跨 agent skill index、installer 或质量 benchmark。
 - 快速验证：发布一页 demo README，询问维护者/用户这个 companion tool 是否应该存在，再发 3 条中立的 fake-door 评论或帖子。
@@ -59,7 +59,7 @@ Languages: <a href="#zh-cn">简体中文</a> · <a href="#english">English</a>
 #### zhayujie/CowAgent
 
 - URL: https://github.com/zhayujie/CowAgent
-- Score: 90.1 (build-now)
+- Score: 90.4 (build-now)
 - 为什么现在值得看：已有大受众，近期活跃，stars/day 代理指标强，issue 讨论显示需求，生态具备扩展形态
 - 构建角度：围绕该生态构建跨 agent skill index、installer 或质量 benchmark。
 - 快速验证：发布一页 demo README，询问维护者/用户这个 companion tool 是否应该存在，再发 3 条中立的 fake-door 评论或帖子。
@@ -79,7 +79,7 @@ Languages: <a href="#zh-cn">简体中文</a> · <a href="#english">English</a>
 #### coreyhaines31/marketingskills
 
 - URL: https://github.com/coreyhaines31/marketingskills
-- Score: 88.7 (build-now)
+- Score: 88.6 (build-now)
 - 为什么现在值得看：已有大受众，近期活跃，stars/day 代理指标强，生态具备扩展形态，生态仍新，存在空位
 - 构建角度：围绕该生态构建跨 agent skill index、installer 或质量 benchmark。
 - 快速验证：发布一页 demo README，询问维护者/用户这个 companion tool 是否应该存在，再发 3 条中立的 fake-door 评论或帖子。
@@ -87,27 +87,27 @@ Languages: <a href="#zh-cn">简体中文</a> · <a href="#english">English</a>
   - [Roll out one-clause tool descriptions to the other skills](https://github.com/coreyhaines31/marketingskills/issues/994) (4 comments, 0 reactions)
   - [Approve publishing the December skills batch](https://github.com/coreyhaines31/marketingskills/issues/1153) (2 comments, 0 reactions)
 
-#### qybaihe/bla
-
-- URL: https://github.com/qybaihe/bla
-- Score: 88.1 (build-now)
-- 为什么现在值得看：已有大受众，近期活跃，stars/day 代理指标强，生态具备扩展形态，生态仍新，存在空位
-- 构建角度：围绕该生态构建跨 agent skill index、installer 或质量 benchmark。
-- 快速验证：发布一页 demo README，询问维护者/用户这个 companion tool 是否应该存在，再发 3 条中立的 fake-door 评论或帖子。
-- Issue 样本：
-  - [feat(mcp/skill): transport and interaction upgrade, CI skill (PR7, optional)](https://github.com/qybaihe/bla/issues/75) (4 comments, 0 reactions)
-  - [is bla support compile with msvc？](https://github.com/qybaihe/bla/issues/22) (2 comments, 0 reactions)
-
 #### Nanako0129/sepia
 
 - URL: https://github.com/Nanako0129/sepia
-- Score: 86.8 (build-now)
+- Score: 86.7 (build-now)
 - 为什么现在值得看：已有大受众，近期活跃，stars/day 代理指标强，生态具备扩展形态，生态仍新，存在空位
 - 构建角度：围绕该生态构建跨 agent skill index、installer 或质量 benchmark。
 - 快速验证：发布一页 demo README，询问维护者/用户这个 companion tool 是否应该存在，再发 3 条中立的 fake-door 评论或帖子。
 - Issue 样本：
   - [docs: add a Japanese README](https://github.com/Nanako0129/sepia/issues/310) (1 comments, 0 reactions)
   - [Request: Traditional Chinese (zh-TW) skill descriptions in the slash-command picker](https://github.com/Nanako0129/sepia/issues/319) (0 comments, 0 reactions)
+
+#### qybaihe/bla
+
+- URL: https://github.com/qybaihe/bla
+- Score: 85.9 (build-now)
+- 为什么现在值得看：已有大受众，近期活跃，stars/day 代理指标强，生态具备扩展形态，生态仍新，存在空位
+- 构建角度：围绕该生态构建跨 agent skill index、installer 或质量 benchmark。
+- 快速验证：发布一页 demo README，询问维护者/用户这个 companion tool 是否应该存在，再发 3 条中立的 fake-door 评论或帖子。
+- Issue 样本：
+  - [feat(mcp/skill): transport and interaction upgrade, CI skill (PR7, optional)](https://github.com/qybaihe/bla/issues/75) (4 comments, 0 reactions)
+  - [is bla support compile with msvc？](https://github.com/qybaihe/bla/issues/22) (2 comments, 0 reactions)
 
 #### kajisho5/ffmpeg-skill
 
@@ -139,7 +139,7 @@ Languages: <a href="#zh-cn">简体中文</a> · <a href="#english">English</a>
 
 ## English
 
-Generated: `2026-12-07T11:45:43.557034+00:00`
+Generated: `2026-12-08T13:25:02.089958+00:00`
 
 A daily GitHub radar for AI agent skills, MCP servers, prompts, and agent-native developer tools.
 
@@ -147,38 +147,38 @@ A daily GitHub radar for AI agent skills, MCP servers, prompts, and agent-native
 
 | Rank | Repo | Score | Stage | Stars | Signal | Angle |
 |---:|---|---:|---|---:|---|---|
-| 1 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 90.7 | build-now | 123185 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
-| 2 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 90.1 | build-now | 48272 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
-| 3 | [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 90.0 | build-now | 2081 | large existing audience, recently active | Build an MCP registry, security checker, config generator, or compatibility layer. |
-| 4 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 88.7 | build-now | 64888 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
-| 5 | [qybaihe/bla](https://github.com/qybaihe/bla) | 88.1 | build-now | 8426 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
-| 6 | [Nanako0129/sepia](https://github.com/Nanako0129/sepia) | 86.8 | build-now | 4052 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
-| 7 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 83.6 | build-now | 14884 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
+| 1 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 90.6 | build-now | 123472 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
+| 2 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 90.4 | build-now | 48278 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
+| 3 | [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 90.0 | build-now | 2172 | large existing audience, recently active | Build an MCP registry, security checker, config generator, or compatibility layer. |
+| 4 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 88.6 | build-now | 65124 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
+| 5 | [Nanako0129/sepia](https://github.com/Nanako0129/sepia) | 86.7 | build-now | 4067 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
+| 6 | [qybaihe/bla](https://github.com/qybaihe/bla) | 85.9 | build-now | 8500 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
+| 7 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 83.6 | build-now | 15132 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
 | 8 | [getsentry/MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) | 82.8 | build-now | 6631 | large existing audience, recently active | Build an MCP registry, security checker, config generator, or compatibility layer. |
-| 9 | [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) | 82.8 | build-now | 11885 | large existing audience, recently active | Build an MCP registry, security checker, config generator, or compatibility layer. |
-| 10 | [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 82.3 | build-now | 19617 | large existing audience, recently active | Build an MCP registry, security checker, config generator, or compatibility layer. |
-| 11 | [samugit83/redamon](https://github.com/samugit83/redamon) | 81.7 | build-now | 3650 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
-| 12 | [AMAP-ML/LongHorizon-Harness](https://github.com/AMAP-ML/LongHorizon-Harness) | 81.4 | build-now | 1916 | large existing audience, recently active | Build an agent-native CLI wrapper with JSON output, examples, and deterministic workflows. |
-| 13 | [raullenchai/Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) | 81.2 | build-now | 4238 | large existing audience, recently active | Build an MCP registry, security checker, config generator, or compatibility layer. |
-| 14 | [1llu50ry/Decompile](https://github.com/1llu50ry/Decompile) | 81.1 | build-now | 643 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
-| 15 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 81.0 | build-now | 317960 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
-| 16 | [repoprompt/repoprompt-ce](https://github.com/repoprompt/repoprompt-ce) | 80.3 | build-now | 1005 | large existing audience, recently active | Build an MCP registry, security checker, config generator, or compatibility layer. |
-| 17 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 80.0 | build-now | 86211 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
-| 18 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 79.2 | probe-this-week | 50974 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
-| 19 | [moltis-org/moltis](https://github.com/moltis-org/moltis) | 78.0 | probe-this-week | 2998 | large existing audience, recently active | Build an MCP registry, security checker, config generator, or compatibility layer. |
-| 20 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 77.9 | probe-this-week | 86048 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
-| 21 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 77.2 | probe-this-week | 48750 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
-| 22 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 77.0 | probe-this-week | 104840 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
-| 23 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 77.0 | probe-this-week | 81662 | large existing audience, recently active | Build an MCP registry, security checker, config generator, or compatibility layer. |
-| 24 | [microsoft/intelligent-terminal](https://github.com/microsoft/intelligent-terminal) | 76.5 | probe-this-week | 2319 | large existing audience, recently active | Build an agent-native CLI wrapper with JSON output, examples, and deterministic workflows. |
-| 25 | [blader/humanizer](https://github.com/blader/humanizer) | 76.2 | probe-this-week | 77874 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
+| 9 | [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) | 82.8 | build-now | 11896 | large existing audience, recently active | Build an MCP registry, security checker, config generator, or compatibility layer. |
+| 10 | [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 82.3 | build-now | 19811 | large existing audience, recently active | Build an MCP registry, security checker, config generator, or compatibility layer. |
+| 11 | [raullenchai/Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) | 82.0 | build-now | 4244 | large existing audience, recently active | Build an MCP registry, security checker, config generator, or compatibility layer. |
+| 12 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 81.8 | build-now | 81719 | large existing audience, recently active | Build an MCP registry, security checker, config generator, or compatibility layer. |
+| 13 | [samugit83/redamon](https://github.com/samugit83/redamon) | 81.6 | build-now | 3667 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
+| 14 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 81.5 | build-now | 51094 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
+| 15 | [AMAP-ML/LongHorizon-Harness](https://github.com/AMAP-ML/LongHorizon-Harness) | 81.3 | build-now | 1919 | large existing audience, recently active | Build an agent-native CLI wrapper with JSON output, examples, and deterministic workflows. |
+| 16 | [1llu50ry/Decompile](https://github.com/1llu50ry/Decompile) | 81.1 | build-now | 645 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
+| 17 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 81.0 | build-now | 319048 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
+| 18 | [moltis-org/moltis](https://github.com/moltis-org/moltis) | 81.0 | build-now | 2998 | large existing audience, recently active | Build an MCP registry, security checker, config generator, or compatibility layer. |
+| 19 | [repoprompt/repoprompt-ce](https://github.com/repoprompt/repoprompt-ce) | 80.3 | build-now | 1005 | large existing audience, recently active | Build an MCP registry, security checker, config generator, or compatibility layer. |
+| 20 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 80.0 | build-now | 86258 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
+| 21 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 77.1 | probe-this-week | 48756 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
+| 22 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 77.0 | probe-this-week | 86319 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
+| 23 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 77.0 | probe-this-week | 106144 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
+| 24 | [microsoft/intelligent-terminal](https://github.com/microsoft/intelligent-terminal) | 76.8 | probe-this-week | 2334 | large existing audience, recently active | Build an agent-native CLI wrapper with JSON output, examples, and deterministic workflows. |
+| 25 | [blader/humanizer](https://github.com/blader/humanizer) | 76.2 | probe-this-week | 78267 | large existing audience, recently active | Build a cross-agent skill index, installer, or quality benchmark around this ecosystem. |
 
 ### Build Briefs
 
 #### addyosmani/agent-skills
 
 - URL: https://github.com/addyosmani/agent-skills
-- Score: 90.7 (build-now)
+- Score: 90.6 (build-now)
 - Why now: large existing audience, recently active, strong stars-per-day proxy, issue discussion shows demand, extension-shaped ecosystem, young enough for ecosystem gaps, high saturation risk
 - Project angle: Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.
 - Fast validation: publish a one-page demo README, ask maintainers/users if the companion tool should exist, then open 3 fake-door comments or posts.
@@ -190,7 +190,7 @@ A daily GitHub radar for AI agent skills, MCP servers, prompts, and agent-native
 #### zhayujie/CowAgent
 
 - URL: https://github.com/zhayujie/CowAgent
-- Score: 90.1 (build-now)
+- Score: 90.4 (build-now)
 - Why now: large existing audience, recently active, strong stars-per-day proxy, issue discussion shows demand, extension-shaped ecosystem
 - Project angle: Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.
 - Fast validation: publish a one-page demo README, ask maintainers/users if the companion tool should exist, then open 3 fake-door comments or posts.
@@ -210,7 +210,7 @@ A daily GitHub radar for AI agent skills, MCP servers, prompts, and agent-native
 #### coreyhaines31/marketingskills
 
 - URL: https://github.com/coreyhaines31/marketingskills
-- Score: 88.7 (build-now)
+- Score: 88.6 (build-now)
 - Why now: large existing audience, recently active, strong stars-per-day proxy, extension-shaped ecosystem, young enough for ecosystem gaps
 - Project angle: Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.
 - Fast validation: publish a one-page demo README, ask maintainers/users if the companion tool should exist, then open 3 fake-door comments or posts.
@@ -218,27 +218,27 @@ A daily GitHub radar for AI agent skills, MCP servers, prompts, and agent-native
   - [Roll out one-clause tool descriptions to the other skills](https://github.com/coreyhaines31/marketingskills/issues/994) (4 comments, 0 reactions)
   - [Approve publishing the December skills batch](https://github.com/coreyhaines31/marketingskills/issues/1153) (2 comments, 0 reactions)
 
-#### qybaihe/bla
-
-- URL: https://github.com/qybaihe/bla
-- Score: 88.1 (build-now)
-- Why now: large existing audience, recently active, strong stars-per-day proxy, extension-shaped ecosystem, young enough for ecosystem gaps
-- Project angle: Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.
-- Fast validation: publish a one-page demo README, ask maintainers/users if the companion tool should exist, then open 3 fake-door comments or posts.
-- Issue sample:
-  - [feat(mcp/skill): transport and interaction upgrade, CI skill (PR7, optional)](https://github.com/qybaihe/bla/issues/75) (4 comments, 0 reactions)
-  - [is bla support compile with msvc？](https://github.com/qybaihe/bla/issues/22) (2 comments, 0 reactions)
-
 #### Nanako0129/sepia
 
 - URL: https://github.com/Nanako0129/sepia
-- Score: 86.8 (build-now)
+- Score: 86.7 (build-now)
 - Why now: large existing audience, recently active, strong stars-per-day proxy, extension-shaped ecosystem, young enough for ecosystem gaps
 - Project angle: Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.
 - Fast validation: publish a one-page demo README, ask maintainers/users if the companion tool should exist, then open 3 fake-door comments or posts.
 - Issue sample:
   - [docs: add a Japanese README](https://github.com/Nanako0129/sepia/issues/310) (1 comments, 0 reactions)
   - [Request: Traditional Chinese (zh-TW) skill descriptions in the slash-command picker](https://github.com/Nanako0129/sepia/issues/319) (0 comments, 0 reactions)
+
+#### qybaihe/bla
+
+- URL: https://github.com/qybaihe/bla
+- Score: 85.9 (build-now)
+- Why now: large existing audience, recently active, strong stars-per-day proxy, extension-shaped ecosystem, young enough for ecosystem gaps
+- Project angle: Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.
+- Fast validation: publish a one-page demo README, ask maintainers/users if the companion tool should exist, then open 3 fake-door comments or posts.
+- Issue sample:
+  - [feat(mcp/skill): transport and interaction upgrade, CI skill (PR7, optional)](https://github.com/qybaihe/bla/issues/75) (4 comments, 0 reactions)
+  - [is bla support compile with msvc？](https://github.com/qybaihe/bla/issues/22) (2 comments, 0 reactions)
 
 #### kajisho5/ffmpeg-skill
 
