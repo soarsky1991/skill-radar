@@ -1,0 +1,4895 @@
+{
+  "generated_at": "2026-12-22T09:07:45.319028+00:00",
+  "since": "2026-11-07",
+  "queries": [
+    {
+      "label": "agent-skills",
+      "q": "agent skills AI coding stars:>50"
+    },
+    {
+      "label": "claude-code-skills",
+      "q": "claude code skills stars:>50"
+    },
+    {
+      "label": "codex-skills",
+      "q": "codex skills AI agent stars:>20"
+    },
+    {
+      "label": "mcp-tools",
+      "q": "MCP server agent tools stars:>100 created:>=2025-01-01"
+    },
+    {
+      "label": "agent-native-cli",
+      "q": "agent native CLI stars:>100 created:>=2025-01-01"
+    },
+    {
+      "label": "context-engineering",
+      "q": "context engineering agent coding stars:>100"
+    },
+    {
+      "label": "prompt-systems",
+      "q": "system prompts AI agents stars:>100 created:>=2024-01-01"
+    },
+    {
+      "label": "creator-automation",
+      "q": "AI content automation markdown obsidian creator stars:>20"
+    }
+  ],
+  "repos": [
+    {
+      "repo": {
+        "full_name": "addyosmani/agent-skills",
+        "name": "agent-skills",
+        "owner": "addyosmani",
+        "description": "Production-grade engineering skills for AI coding agents.",
+        "url": "https://github.com/addyosmani/agent-skills",
+        "stars": 126157,
+        "forks": 13120,
+        "open_issues": 122,
+        "language": "JavaScript",
+        "topics": [
+          "agent-skills",
+          "antigravity",
+          "claude-code",
+          "codex",
+          "cursor",
+          "skills"
+        ],
+        "created_at": "2026-02-15T20:20:26Z",
+        "pushed_at": "2026-12-19T18:46:25Z",
+        "query_label": "agent-skills"
+      },
+      "issues": [
+        {
+          "number": 781,
+          "title": "hey 我来自中国 最近在研究您的这份coding agent workflow 但和matt skills对比下来 我有一个疑惑",
+          "url": "https://github.com/addyosmani/agent-skills/issues/781",
+          "state": "closed",
+          "comments": 4,
+          "reactions": 0,
+          "created_at": "2026-11-10T01:00:48Z",
+          "updated_at": "2026-11-18T20:04:56Z",
+          "labels": []
+        },
+        {
+          "number": 850,
+          "title": "[skill-gap]: Let the TDD skill respect repository limits on local full-suite runs",
+          "url": "https://github.com/addyosmani/agent-skills/issues/850",
+          "state": "open",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-12-09T08:25:49Z",
+          "updated_at": "2026-12-19T18:45:13Z",
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 817,
+          "title": "documentation-and-adrs: drift check reports \"current\" in a shallow clone",
+          "url": "https://github.com/addyosmani/agent-skills/issues/817",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-11-26T01:57:01Z",
+          "updated_at": "2026-12-03T05:42:21Z",
+          "labels": []
+        },
+        {
+          "number": 846,
+          "title": "Support Agent Plugins Extensions",
+          "url": "https://github.com/addyosmani/agent-skills/issues/846",
+          "state": "open",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-12-08T18:41:39Z",
+          "updated_at": "2026-12-21T15:02:36Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 89.8,
+        "stage": "build-now",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 9.8,
+          "velocity_proxy": 18.0,
+          "issue_demand": 16.9,
+          "extensibility": 14.0,
+          "creator_fit": 0.0,
+          "open_surface": 8.0,
+          "novelty": 8.0,
+          "saturation_penalty": 10.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "issue discussion shows demand",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps",
+          "high saturation risk"
+        ],
+        "top_issues": [
+          {
+            "number": 781,
+            "title": "hey 我来自中国 最近在研究您的这份coding agent workflow 但和matt skills对比下来 我有一个疑惑",
+            "url": "https://github.com/addyosmani/agent-skills/issues/781",
+            "state": "closed",
+            "comments": 4,
+            "reactions": 0,
+            "created_at": "2026-11-10T01:00:48Z",
+            "updated_at": "2026-11-18T20:04:56Z",
+            "labels": []
+          },
+          {
+            "number": 850,
+            "title": "[skill-gap]: Let the TDD skill respect repository limits on local full-suite runs",
+            "url": "https://github.com/addyosmani/agent-skills/issues/850",
+            "state": "open",
+            "comments": 3,
+            "reactions": 0,
+            "created_at": "2026-12-09T08:25:49Z",
+            "updated_at": "2026-12-19T18:45:13Z",
+            "labels": [
+              "enhancement"
+            ]
+          },
+          {
+            "number": 817,
+            "title": "documentation-and-adrs: drift check reports \"current\" in a shallow clone",
+            "url": "https://github.com/addyosmani/agent-skills/issues/817",
+            "state": "closed",
+            "comments": 2,
+            "reactions": 0,
+            "created_at": "2026-11-26T01:57:01Z",
+            "updated_at": "2026-12-03T05:42:21Z",
+            "labels": []
+          },
+          {
+            "number": 846,
+            "title": "Support Agent Plugins Extensions",
+            "url": "https://github.com/addyosmani/agent-skills/issues/846",
+            "state": "open",
+            "comments": 2,
+            "reactions": 0,
+            "created_at": "2026-12-08T18:41:39Z",
+            "updated_at": "2026-12-21T15:02:36Z",
+            "labels": []
+          }
+        ]
+      }
+    },
+    {
+      "repo": {
+        "full_name": "clipy-recorder/clipy",
+        "name": "clipy",
+        "owner": "clipy-recorder",
+        "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+        "url": "https://github.com/clipy-recorder/clipy",
+        "stars": 4997,
+        "forks": 5009,
+        "open_issues": 122,
+        "language": "Rust",
+        "topics": [
+          "agent-readable",
+          "ai-agents",
+          "ai-screen-recorder",
+          "arec",
+          "claude-code",
+          "claude-code-plugin",
+          "codex",
+          "cursor",
+          "local-first",
+          "macos",
+          "mcp-server",
+          "privacy",
+          "rust",
+          "screen-recorder",
+          "screen-recording",
+          "tauri",
+          "transcription",
+          "typescript",
+          "video-to-markdown",
+          "windows"
+        ],
+        "created_at": "2026-11-22T16:08:49Z",
+        "pushed_at": "2026-12-10T23:04:33Z",
+        "query_label": "agent-native-cli"
+      },
+      "issues": [
+        {
+          "number": 38,
+          "title": "[M09] Open track: find and fix a real bug",
+          "url": "https://github.com/clipy-recorder/clipy/issues/38",
+          "state": "open",
+          "comments": 40,
+          "reactions": 0,
+          "created_at": "2026-11-24T12:30:23Z",
+          "updated_at": "2026-12-04T07:32:44Z",
+          "labels": [
+            "hiring-task",
+            "tier: hard",
+            "needs: any-os",
+            "area: any"
+          ]
+        },
+        {
+          "number": 228,
+          "title": "Troubleshooting section in CONTRIBUTING for setup failures",
+          "url": "https://github.com/clipy-recorder/clipy/issues/228",
+          "state": "closed",
+          "comments": 17,
+          "reactions": 0,
+          "created_at": "2026-11-28T10:37:54Z",
+          "updated_at": "2026-11-30T13:11:21Z",
+          "labels": [
+            "documentation",
+            "good first issue",
+            "tier: easy",
+            "needs: any-os",
+            "area: docs"
+          ]
+        },
+        {
+          "number": 210,
+          "title": "Shortcuts editor: say when a shortcut is set but not working",
+          "url": "https://github.com/clipy-recorder/clipy/issues/210",
+          "state": "open",
+          "comments": 9,
+          "reactions": 0,
+          "created_at": "2026-11-28T10:36:36Z",
+          "updated_at": "2026-12-18T11:35:46Z",
+          "labels": [
+            "accessibility",
+            "enhancement",
+            "good first issue",
+            "tier: easy",
+            "needs: desktop",
+            "area: desktop"
+          ]
+        },
+        {
+          "number": 92,
+          "title": "[T04] Try `/watch` on YouTube, Loom and a local file, and fix the first thing that trips you up",
+          "url": "https://github.com/clipy-recorder/clipy/issues/92",
+          "state": "open",
+          "comments": 7,
+          "reactions": 0,
+          "created_at": "2026-11-26T10:56:50Z",
+          "updated_at": "2026-12-01T19:46:58Z",
+          "labels": [
+            "hiring-task",
+            "tier: easy",
+            "needs: any-os",
+            "area: docs"
+          ]
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 89.1,
+        "stage": "build-now",
+        "angle": "Build an MCP registry, security checker, config generator, or compatibility layer.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 9.1,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 14.0,
+          "creator_fit": 5.0,
+          "open_surface": 8.0,
+          "novelty": 10.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "coreyhaines31/marketingskills",
+        "name": "marketingskills",
+        "owner": "coreyhaines31",
+        "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+        "url": "https://github.com/coreyhaines31/marketingskills",
+        "stars": 67703,
+        "forks": 10156,
+        "open_issues": 67,
+        "language": "JavaScript",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "ai-seo",
+          "claude",
+          "claude-code",
+          "claude-code-plugin",
+          "claude-skills",
+          "codex",
+          "content-marketing",
+          "conversion-rate-optimization",
+          "copywriting",
+          "cursor",
+          "email-marketing",
+          "generative-engine-optimization",
+          "growth-marketing",
+          "marketing",
+          "marketing-automation",
+          "saas-marketing",
+          "seo",
+          "skill-md"
+        ],
+        "created_at": "2026-01-15T19:45:23Z",
+        "pushed_at": "2026-12-22T00:21:22Z",
+        "query_label": "agent-skills"
+      },
+      "issues": [
+        {
+          "number": 994,
+          "title": "Roll out one-clause tool descriptions to the other skills",
+          "url": "https://github.com/coreyhaines31/marketingskills/issues/994",
+          "state": "closed",
+          "comments": 4,
+          "reactions": 0,
+          "created_at": "2026-11-18T18:12:36Z",
+          "updated_at": "2026-11-19T23:53:43Z",
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 1153,
+          "title": "Approve publishing the December skills batch",
+          "url": "https://github.com/coreyhaines31/marketingskills/issues/1153",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-12-06T11:01:49Z",
+          "updated_at": "2026-12-06T22:04:13Z",
+          "labels": []
+        },
+        {
+          "number": 1123,
+          "title": "revops: test-account guardrail (substring match)",
+          "url": "https://github.com/coreyhaines31/marketingskills/issues/1123",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-12-05T20:33:58Z",
+          "updated_at": "2026-12-06T21:58:10Z",
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 954,
+          "title": "Trigger eval: close the remaining judgement-question gap",
+          "url": "https://github.com/coreyhaines31/marketingskills/issues/954",
+          "state": "open",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-09T23:21:22Z",
+          "updated_at": "2026-12-02T13:06:47Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 88.0,
+        "stage": "build-now",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 8.7,
+          "extensibility": 14.0,
+          "creator_fit": 3.0,
+          "open_surface": 7.3,
+          "novelty": 8.0,
+          "saturation_penalty": 6.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": [
+          {
+            "number": 994,
+            "title": "Roll out one-clause tool descriptions to the other skills",
+            "url": "https://github.com/coreyhaines31/marketingskills/issues/994",
+            "state": "closed",
+            "comments": 4,
+            "reactions": 0,
+            "created_at": "2026-11-18T18:12:36Z",
+            "updated_at": "2026-11-19T23:53:43Z",
+            "labels": [
+              "enhancement"
+            ]
+          },
+          {
+            "number": 1153,
+            "title": "Approve publishing the December skills batch",
+            "url": "https://github.com/coreyhaines31/marketingskills/issues/1153",
+            "state": "closed",
+            "comments": 2,
+            "reactions": 0,
+            "created_at": "2026-12-06T11:01:49Z",
+            "updated_at": "2026-12-06T22:04:13Z",
+            "labels": []
+          }
+        ]
+      }
+    },
+    {
+      "repo": {
+        "full_name": "Nanako0129/sepia",
+        "name": "sepia",
+        "owner": "Nanako0129",
+        "description": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",
+        "url": "https://github.com/Nanako0129/sepia",
+        "stars": 4130,
+        "forks": 259,
+        "open_issues": 7,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "ai-writing",
+          "antigravity",
+          "claude-code",
+          "codex",
+          "developer-tools",
+          "fiction",
+          "grok",
+          "humanizer",
+          "llm",
+          "prompt-engineering",
+          "writing-tools"
+        ],
+        "created_at": "2026-08-28T05:56:49Z",
+        "pushed_at": "2026-12-07T09:24:41Z",
+        "query_label": "agent-native-cli"
+      },
+      "issues": [
+        {
+          "number": 310,
+          "title": "docs: add a Japanese README",
+          "url": "https://github.com/Nanako0129/sepia/issues/310",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-15T17:44:41Z",
+          "updated_at": "2026-12-05T16:09:22Z",
+          "labels": []
+        },
+        {
+          "number": 319,
+          "title": "Request: Traditional Chinese (zh-TW) skill descriptions in the slash-command picker",
+          "url": "https://github.com/Nanako0129/sepia/issues/319",
+          "state": "open",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-12-07T02:18:07Z",
+          "updated_at": "2026-12-07T02:18:07Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 85.9,
+        "stage": "build-now",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 8.8,
+          "velocity_proxy": 18.0,
+          "issue_demand": 6.5,
+          "extensibility": 14.0,
+          "creator_fit": 0.0,
+          "open_surface": 3.6,
+          "novelty": 10.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": [
+          {
+            "number": 310,
+            "title": "docs: add a Japanese README",
+            "url": "https://github.com/Nanako0129/sepia/issues/310",
+            "state": "closed",
+            "comments": 1,
+            "reactions": 0,
+            "created_at": "2026-11-15T17:44:41Z",
+            "updated_at": "2026-12-05T16:09:22Z",
+            "labels": []
+          },
+          {
+            "number": 319,
+            "title": "Request: Traditional Chinese (zh-TW) skill descriptions in the slash-command picker",
+            "url": "https://github.com/Nanako0129/sepia/issues/319",
+            "state": "open",
+            "comments": 0,
+            "reactions": 0,
+            "created_at": "2026-12-07T02:18:07Z",
+            "updated_at": "2026-12-07T02:18:07Z",
+            "labels": []
+          }
+        ]
+      }
+    },
+    {
+      "repo": {
+        "full_name": "mvanhorn/last30days-skill",
+        "name": "last30days-skill",
+        "owner": "mvanhorn",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "stars": 86610,
+        "forks": 7708,
+        "open_issues": 22,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "artificial-intelligence",
+          "automation",
+          "claude-code",
+          "claude-code-plugin",
+          "claude-code-skills",
+          "claude-skills",
+          "codex",
+          "cursor",
+          "instagram",
+          "llms",
+          "mcp-server",
+          "openclaw",
+          "osint",
+          "python3",
+          "reddit",
+          "tiktok",
+          "twitter",
+          "youtube"
+        ],
+        "created_at": "2026-01-23T20:37:37Z",
+        "pushed_at": "2026-12-22T06:28:06Z",
+        "query_label": "codex-skills"
+      },
+      "issues": [
+        {
+          "number": 1449,
+          "title": "v4.0.1 test run: Techmeme stuck at 10, planner adds unrequested sources, hiring-signal and Polymarket glitches",
+          "url": "https://github.com/mvanhorn/last30days-skill/issues/1449",
+          "state": "closed",
+          "comments": 4,
+          "reactions": 0,
+          "created_at": "2026-11-15T17:36:04Z",
+          "updated_at": "2026-11-25T17:52:04Z",
+          "labels": []
+        },
+        {
+          "number": 1873,
+          "title": "Claude Code Stop hook fails on Windows: `python3` resolves to the Microsoft Store placeholder",
+          "url": "https://github.com/mvanhorn/last30days-skill/issues/1873",
+          "state": "closed",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-12-12T08:22:28Z",
+          "updated_at": "2026-12-18T08:43:55Z",
+          "labels": []
+        },
+        {
+          "number": 1876,
+          "title": "Proposal: Optional Social Fetch provider backend (1 key / hosted MCP for Reddit, X, YouTube, TikTok, Instagram & LinkedIn)",
+          "url": "https://github.com/mvanhorn/last30days-skill/issues/1876",
+          "state": "closed",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-12-12T14:52:25Z",
+          "updated_at": "2026-12-19T18:43:54Z",
+          "labels": []
+        },
+        {
+          "number": 1534,
+          "title": "https://last30days.app/ is yours?",
+          "url": "https://github.com/mvanhorn/last30days-skill/issues/1534",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-11-18T10:30:38Z",
+          "updated_at": "2026-11-18T14:51:31Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 85.6,
+        "stage": "build-now",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 9.1,
+          "extensibility": 14.0,
+          "creator_fit": 2.0,
+          "open_surface": 5.4,
+          "novelty": 8.0,
+          "saturation_penalty": 6.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": [
+          {
+            "number": 1449,
+            "title": "v4.0.1 test run: Techmeme stuck at 10, planner adds unrequested sources, hiring-signal and Polymarket glitches",
+            "url": "https://github.com/mvanhorn/last30days-skill/issues/1449",
+            "state": "closed",
+            "comments": 4,
+            "reactions": 0,
+            "created_at": "2026-11-15T17:36:04Z",
+            "updated_at": "2026-11-25T17:52:04Z",
+            "labels": []
+          },
+          {
+            "number": 1876,
+            "title": "Proposal: Optional Social Fetch provider backend (1 key / hosted MCP for Reddit, X, YouTube, TikTok, Instagram & LinkedIn)",
+            "url": "https://github.com/mvanhorn/last30days-skill/issues/1876",
+            "state": "closed",
+            "comments": 3,
+            "reactions": 0,
+            "created_at": "2026-12-12T14:52:25Z",
+            "updated_at": "2026-12-19T18:43:54Z",
+            "labels": []
+          }
+        ]
+      }
+    },
+    {
+      "repo": {
+        "full_name": "qybaihe/bla",
+        "name": "bla",
+        "owner": "qybaihe",
+        "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+        "url": "https://github.com/qybaihe/bla",
+        "stars": 9085,
+        "forks": 1096,
+        "open_issues": 1,
+        "language": "TypeScript",
+        "topics": [
+          "adversarial-ai",
+          "ai-security",
+          "android-security",
+          "binary-protection",
+          "claude-code",
+          "codex",
+          "cursor",
+          "electron-security",
+          "gguf",
+          "ghidra",
+          "llm-security",
+          "mcp",
+          "mcp-server",
+          "obfuscation",
+          "python-security",
+          "reverse-engineering",
+          "safetensors",
+          "software-protection",
+          "webassembly"
+        ],
+        "created_at": "2026-10-25T05:25:45Z",
+        "pushed_at": "2026-12-22T05:42:15Z",
+        "query_label": "agent-native-cli"
+      },
+      "issues": [
+        {
+          "number": 157,
+          "title": "windows pe文件harden效果不佳",
+          "url": "https://github.com/qybaihe/bla/issues/157",
+          "state": "closed",
+          "comments": 5,
+          "reactions": 0,
+          "created_at": "2026-11-09T07:31:59Z",
+          "updated_at": "2026-11-17T03:40:03Z",
+          "labels": []
+        },
+        {
+          "number": 169,
+          "title": "您好，请问，被 vmprotect 加密过的 exe 和 dll 是否适用？",
+          "url": "https://github.com/qybaihe/bla/issues/169",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-11-10T11:59:44Z",
+          "updated_at": "2026-11-12T08:12:30Z",
+          "labels": []
+        },
+        {
+          "number": 177,
+          "title": "List the BLA plugin on the Claude marketplace",
+          "url": "https://github.com/qybaihe/bla/issues/177",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-11-12T07:19:48Z",
+          "updated_at": "2026-11-15T12:19:23Z",
+          "labels": []
+        },
+        {
+          "number": 531,
+          "title": "plugin install fails Claude Code manifest validation: plugin.json skills[0] uses \"../\" (should be \"./\")",
+          "url": "https://github.com/qybaihe/bla/issues/531",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-12-10T15:18:06Z",
+          "updated_at": "2026-12-11T05:11:19Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 85.0,
+        "stage": "build-now",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 7.8,
+          "extensibility": 13.0,
+          "creator_fit": 0.0,
+          "open_surface": 1.2,
+          "novelty": 10.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": [
+          {
+            "number": 177,
+            "title": "List the BLA plugin on the Claude marketplace",
+            "url": "https://github.com/qybaihe/bla/issues/177",
+            "state": "closed",
+            "comments": 2,
+            "reactions": 0,
+            "created_at": "2026-11-12T07:19:48Z",
+            "updated_at": "2026-11-15T12:19:23Z",
+            "labels": []
+          },
+          {
+            "number": 531,
+            "title": "plugin install fails Claude Code manifest validation: plugin.json skills[0] uses \"../\" (should be \"./\")",
+            "url": "https://github.com/qybaihe/bla/issues/531",
+            "state": "closed",
+            "comments": 2,
+            "reactions": 0,
+            "created_at": "2026-12-10T15:18:06Z",
+            "updated_at": "2026-12-11T05:11:19Z",
+            "labels": []
+          }
+        ]
+      }
+    },
+    {
+      "repo": {
+        "full_name": "kajisho5/ffmpeg-skill",
+        "name": "ffmpeg-skill",
+        "owner": "kajisho5",
+        "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+        "url": "https://github.com/kajisho5/ffmpeg-skill",
+        "stars": 18469,
+        "forks": 1390,
+        "open_issues": 25,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "audio-processing",
+          "captions",
+          "claude-code",
+          "codex",
+          "coding-agent",
+          "cursor",
+          "ffmpeg",
+          "gemini-cli-extension",
+          "loudness-normalization",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "python",
+          "subtitles",
+          "transcoding",
+          "video",
+          "video-editing",
+          "whisper"
+        ],
+        "created_at": "2026-09-03T14:33:38Z",
+        "pushed_at": "2026-12-22T08:43:00Z",
+        "query_label": "mcp-tools"
+      },
+      "issues": [
+        {
+          "number": 632,
+          "title": "Plan: make the defect count go down, measured weekly; what ships as 3.x and what waits for 4.0",
+          "url": "https://github.com/kajisho5/ffmpeg-skill/issues/632",
+          "state": "open",
+          "comments": 8,
+          "reactions": 0,
+          "created_at": "2026-11-19T09:08:06Z",
+          "updated_at": "2026-11-27T14:27:31Z",
+          "labels": [
+            "chore"
+          ]
+        },
+        {
+          "number": 470,
+          "title": "Follow-ups found while fixing the audit's high findings (#469)",
+          "url": "https://github.com/kajisho5/ffmpeg-skill/issues/470",
+          "state": "closed",
+          "comments": 7,
+          "reactions": 0,
+          "created_at": "2026-11-12T10:40:59Z",
+          "updated_at": "2026-11-21T22:57:38Z",
+          "labels": [
+            "fix"
+          ]
+        },
+        {
+          "number": 633,
+          "title": "After 4.0: ways to make the 42 tools efficient to use",
+          "url": "https://github.com/kajisho5/ffmpeg-skill/issues/633",
+          "state": "closed",
+          "comments": 6,
+          "reactions": 0,
+          "created_at": "2026-11-19T09:17:50Z",
+          "updated_at": "2026-11-28T08:43:58Z",
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 551,
+          "title": "A picture tool given an audio-only output extension fails inside ffmpeg instead of being refused",
+          "url": "https://github.com/kajisho5/ffmpeg-skill/issues/551",
+          "state": "closed",
+          "comments": 5,
+          "reactions": 0,
+          "created_at": "2026-11-15T15:39:12Z",
+          "updated_at": "2026-11-18T13:10:15Z",
+          "labels": [
+            "bug"
+          ]
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 84.7,
+        "stage": "build-now",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 14.0,
+          "creator_fit": 2.0,
+          "open_surface": 5.7,
+          "novelty": 10.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "cobusgreyling/loop-engineering",
+        "name": "loop-engineering",
+        "owner": "cobusgreyling",
+        "description": "Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and Boris Cherny). Includes loop-audit, loop-init, loop-cost.",
+        "url": "https://github.com/cobusgreyling/loop-engineering",
+        "stars": 11955,
+        "forks": 1594,
+        "open_issues": 57,
+        "language": "TypeScript",
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "ai-coding",
+          "anthropic",
+          "automation",
+          "claude",
+          "claude-code",
+          "codex",
+          "coding-agents",
+          "devops-automation",
+          "devtools",
+          "github-actions",
+          "grok",
+          "llm",
+          "loop-engineering",
+          "mcp",
+          "prompt-engineering"
+        ],
+        "created_at": "2026-06-09T06:28:20Z",
+        "pushed_at": "2026-12-22T08:01:59Z",
+        "query_label": "prompt-systems"
+      },
+      "issues": [
+        {
+          "number": 836,
+          "title": "[pattern] loop-init: add nvidia as a --model-provider for --with-foundry",
+          "url": "https://github.com/cobusgreyling/loop-engineering/issues/836",
+          "state": "open",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-12-03T05:50:38Z",
+          "updated_at": "2026-12-09T18:00:21Z",
+          "labels": [
+            "pattern-request"
+          ]
+        },
+        {
+          "number": 758,
+          "title": "loop-metrics timeframe uses 23/25-hour days across daylight saving transitions",
+          "url": "https://github.com/cobusgreyling/loop-engineering/issues/758",
+          "state": "closed",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-11-08T05:50:12Z",
+          "updated_at": "2026-11-16T11:20:33Z",
+          "labels": []
+        },
+        {
+          "number": 770,
+          "title": "[bug] loop-context silently resets corrupt daily spend state",
+          "url": "https://github.com/cobusgreyling/loop-engineering/issues/770",
+          "state": "closed",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-11-11T04:39:58Z",
+          "updated_at": "2026-11-16T11:21:04Z",
+          "labels": []
+        },
+        {
+          "number": 756,
+          "title": "loop-context budget resolution fails when node is absent from PATH",
+          "url": "https://github.com/cobusgreyling/loop-engineering/issues/756",
+          "state": "closed",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-11-08T05:41:05Z",
+          "updated_at": "2026-11-16T11:20:52Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 84.1,
+        "stage": "build-now",
+        "angle": "Build an MCP registry, security checker, config generator, or compatibility layer.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 14.0,
+          "creator_fit": 2.0,
+          "open_surface": 7.1,
+          "novelty": 8.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "repoprompt/repoprompt-ce",
+        "name": "repoprompt-ce",
+        "owner": "repoprompt",
+        "description": "Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI.",
+        "url": "https://github.com/repoprompt/repoprompt-ce",
+        "stars": 1012,
+        "forks": 141,
+        "open_issues": 132,
+        "language": "Swift",
+        "topics": [
+          "ai-agents",
+          "coding-agents",
+          "context-engineering",
+          "developer-tools",
+          "macos",
+          "mcp",
+          "model-context-protocol",
+          "prompt-engineering",
+          "swift"
+        ],
+        "created_at": "2026-05-12T19:44:16Z",
+        "pushed_at": "2026-12-22T08:59:15Z",
+        "query_label": "context-engineering"
+      },
+      "issues": [
+        {
+          "number": 1841,
+          "title": "Agent Mode transcript: sustained main-thread text relayout hangs the app on large CJK conversations",
+          "url": "https://github.com/repoprompt/repoprompt-ce/issues/1841",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-11-24T10:12:54Z",
+          "updated_at": "2026-11-28T18:55:39Z",
+          "labels": []
+        },
+        {
+          "number": 1663,
+          "title": "Z.ai API key deletion fails with Keychain unexpectedStatus(-25244) on CE 1.9.0",
+          "url": "https://github.com/repoprompt/repoprompt-ce/issues/1663",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-09T01:06:34Z",
+          "updated_at": "2026-11-10T05:38:58Z",
+          "labels": []
+        },
+        {
+          "number": 1721,
+          "title": "Feature request: README translations for repoprompt-ce",
+          "url": "https://github.com/repoprompt/repoprompt-ce/issues/1721",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-14T16:41:57Z",
+          "updated_at": "2026-11-14T16:42:04Z",
+          "labels": []
+        },
+        {
+          "number": 2164,
+          "title": "Newly spawned agent_run child sessions appear un-nested in open windows and open empty after finishing",
+          "url": "https://github.com/repoprompt/repoprompt-ce/issues/2164",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-12-15T16:00:16Z",
+          "updated_at": "2026-12-19T17:57:37Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 83.8,
+        "stage": "build-now",
+        "angle": "Build an MCP registry, security checker, config generator, or compatibility layer.",
+        "scores": {
+          "heat": 22.3,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 3.5,
+          "extensibility": 14.0,
+          "creator_fit": 0.0,
+          "open_surface": 8.0,
+          "novelty": 8.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": [
+          {
+            "number": 1721,
+            "title": "Feature request: README translations for repoprompt-ce",
+            "url": "https://github.com/repoprompt/repoprompt-ce/issues/1721",
+            "state": "closed",
+            "comments": 1,
+            "reactions": 0,
+            "created_at": "2026-11-14T16:41:57Z",
+            "updated_at": "2026-11-14T16:42:04Z",
+            "labels": []
+          }
+        ]
+      }
+    },
+    {
+      "repo": {
+        "full_name": "1llu50ry/Decompile",
+        "name": "Decompile",
+        "owner": "1llu50ry",
+        "description": "MCP (Model Context Protocol) server for game hacking & reverse engineering. A structured knowledge base of 6.000+ skills with full source code archives, specialized agents, and workflow tools - designed to be plugged into Claude, Codex, Cursor, or any MCP-compatible client.",
+        "url": "https://github.com/1llu50ry/Decompile",
+        "stars": 668,
+        "forks": 120,
+        "open_issues": 8,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agent",
+          "anti-cheat",
+          "binary-analysis",
+          "binary-ninja",
+          "cheat-engine",
+          "claude",
+          "codex",
+          "cursor",
+          "decompile",
+          "decompiler",
+          "disassembler",
+          "frida",
+          "ghidra",
+          "ida-pro",
+          "malware-analysis",
+          "mcp",
+          "model-context-protocol",
+          "reverse-engineering",
+          "rust",
+          "static-analysis"
+        ],
+        "created_at": "2026-10-05T06:07:53Z",
+        "pushed_at": "2026-12-21T06:38:16Z",
+        "query_label": "context-engineering"
+      },
+      "issues": [
+        {
+          "number": 25,
+          "title": "Replace LaurieWired/GhidraMCP with TeskesLab/GhydraMCP",
+          "url": "https://github.com/1llu50ry/Decompile/issues/25",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-11-21T14:04:20Z",
+          "updated_at": "2026-11-22T11:16:58Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 82.8,
+        "stage": "build-now",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 21.1,
+          "freshness": 9.9,
+          "velocity_proxy": 18.0,
+          "issue_demand": 3.9,
+          "extensibility": 14.0,
+          "creator_fit": 2.0,
+          "open_surface": 3.8,
+          "novelty": 10.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": [
+          {
+            "number": 25,
+            "title": "Replace LaurieWired/GhidraMCP with TeskesLab/GhydraMCP",
+            "url": "https://github.com/1llu50ry/Decompile/issues/25",
+            "state": "closed",
+            "comments": 2,
+            "reactions": 0,
+            "created_at": "2026-11-21T14:04:20Z",
+            "updated_at": "2026-11-22T11:16:58Z",
+            "labels": []
+          }
+        ]
+      }
+    },
+    {
+      "repo": {
+        "full_name": "getsentry/MobileBuildMCP",
+        "name": "MobileBuildMCP",
+        "owner": "getsentry",
+        "description": "A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.",
+        "url": "https://github.com/getsentry/MobileBuildMCP",
+        "stars": 6682,
+        "forks": 335,
+        "open_issues": 18,
+        "language": "TypeScript",
+        "topics": [
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "model-context-protocol-servers",
+          "tag-non-production",
+          "xcode",
+          "xcodebuild"
+        ],
+        "created_at": "2025-03-09T17:31:18Z",
+        "pushed_at": "2026-12-17T02:18:23Z",
+        "query_label": "mcp-tools"
+      },
+      "issues": [
+        {
+          "number": 573,
+          "title": "[Bug]: ui-automation tap on an alert button's elementRef reports success but doesn't dismiss the alert",
+          "url": "https://github.com/getsentry/MobileBuildMCP/issues/573",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-11-09T11:00:48Z",
+          "updated_at": "2026-12-18T03:33:54Z",
+          "labels": [
+            "stale"
+          ]
+        },
+        {
+          "number": 575,
+          "title": "[Feature]: Bundle AXe 2.0.x to support the iPhone Duo simulator",
+          "url": "https://github.com/getsentry/MobileBuildMCP/issues/575",
+          "state": "open",
+          "comments": 1,
+          "reactions": 2,
+          "created_at": "2026-11-16T17:17:18Z",
+          "updated_at": "2026-12-09T11:44:25Z",
+          "labels": []
+        },
+        {
+          "number": 576,
+          "title": "[Bug]: mobilebuildmcp-cli installs the npm package with @latest",
+          "url": "https://github.com/getsentry/MobileBuildMCP/issues/576",
+          "state": "open",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-19T11:30:34Z",
+          "updated_at": "2026-12-20T03:33:21Z",
+          "labels": [
+            "bug",
+            "stale"
+          ]
+        },
+        {
+          "number": 579,
+          "title": "The host/guest architecture is possible, but XcodeBuildMCP does not currently expose an HTTP transport itself. The current server constructs `StdioServerTransport`, and `xcodebuildmcp mcp` starts that stdio server, so there is no native `--http` or `--port` mode to point sbx at.",
+          "url": "https://github.com/getsentry/MobileBuildMCP/issues/579",
+          "state": "open",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-12-01T08:03:14Z",
+          "updated_at": "2026-12-01T08:03:14Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 82.7,
+        "stage": "build-now",
+        "angle": "Build an MCP registry, security checker, config generator, or compatibility layer.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 9.6,
+          "velocity_proxy": 18.0,
+          "issue_demand": 8.1,
+          "extensibility": 12.0,
+          "creator_fit": 0.0,
+          "open_surface": 5.1,
+          "novelty": 5.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem"
+        ],
+        "top_issues": [
+          {
+            "number": 575,
+            "title": "[Feature]: Bundle AXe 2.0.x to support the iPhone Duo simulator",
+            "url": "https://github.com/getsentry/MobileBuildMCP/issues/575",
+            "state": "open",
+            "comments": 1,
+            "reactions": 2,
+            "created_at": "2026-11-16T17:17:18Z",
+            "updated_at": "2026-12-09T11:44:25Z",
+            "labels": []
+          },
+          {
+            "number": 579,
+            "title": "The host/guest architecture is possible, but XcodeBuildMCP does not currently expose an HTTP transport itself. The current server constructs `StdioServerTransport`, and `xcodebuildmcp mcp` starts that stdio server, so there is no native `--http` or `--port` mode to point sbx at.",
+            "url": "https://github.com/getsentry/MobileBuildMCP/issues/579",
+            "state": "open",
+            "comments": 0,
+            "reactions": 0,
+            "created_at": "2026-12-01T08:03:14Z",
+            "updated_at": "2026-12-01T08:03:14Z",
+            "labels": []
+          }
+        ]
+      }
+    },
+    {
+      "repo": {
+        "full_name": "raullenchai/Rapid-MLX",
+        "name": "Rapid-MLX",
+        "owner": "raullenchai",
+        "description": "Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable tool calling for coding agents. Up to 4× faster than Apple's MLX (mlx-lm) on the same weights.",
+        "url": "https://github.com/raullenchai/Rapid-MLX",
+        "stars": 4284,
+        "forks": 447,
+        "open_issues": 20,
+        "language": "Python",
+        "topics": [
+          "anthropic-api",
+          "apple-silicon",
+          "claude-code",
+          "coding-agents",
+          "continuous-batching",
+          "inference-server",
+          "llm-inference",
+          "llm-server",
+          "lm-studio-alternative",
+          "local-ai",
+          "local-llm",
+          "macos",
+          "mcp",
+          "mlx",
+          "mlx-lm",
+          "ollama-alternative",
+          "omlx-alternative",
+          "openai-compatible",
+          "speculative-decoding",
+          "tool-calling"
+        ],
+        "created_at": "2026-02-25T00:41:44Z",
+        "pushed_at": "2026-12-22T06:03:47Z",
+        "query_label": "mcp-tools"
+      },
+      "issues": [
+        {
+          "number": 6117,
+          "title": "Serving a model from a local directory does not inherit the catalog's parsers for an identifiable architecture",
+          "url": "https://github.com/raullenchai/Rapid-MLX/issues/6117",
+          "state": "closed",
+          "comments": 10,
+          "reactions": 0,
+          "created_at": "2026-12-08T10:57:18Z",
+          "updated_at": "2026-12-14T22:38:25Z",
+          "labels": []
+        },
+        {
+          "number": 6178,
+          "title": "adaptive-harmonic-inkling-2-mini-4bit is admitted on a 24 GB Mac (min_memory_gb 24) but OOMs at 8k context — auto allocation_limit 21.3GB + cache_limit 5.3GB exceed the 22GiB iogpu wired ceiling, and every escape hatch is closed (int8 KV refused, --ssd-offload a no-op)",
+          "url": "https://github.com/raullenchai/Rapid-MLX/issues/6178",
+          "state": "open",
+          "comments": 9,
+          "reactions": 0,
+          "created_at": "2026-12-14T21:38:57Z",
+          "updated_at": "2026-12-21T01:24:22Z",
+          "labels": []
+        },
+        {
+          "number": 6118,
+          "title": "int8 KV cache: MiniCPM5-15B-A2.5B runs out of GPU memory at 128K context and decodes slower than bf16 above 16K",
+          "url": "https://github.com/raullenchai/Rapid-MLX/issues/6118",
+          "state": "closed",
+          "comments": 9,
+          "reactions": 0,
+          "created_at": "2026-12-08T10:57:19Z",
+          "updated_at": "2026-12-17T07:32:58Z",
+          "labels": []
+        },
+        {
+          "number": 5911,
+          "title": "Model support request: inkling2_loop",
+          "url": "https://github.com/raullenchai/Rapid-MLX/issues/5911",
+          "state": "closed",
+          "comments": 7,
+          "reactions": 0,
+          "created_at": "2026-11-21T07:16:15Z",
+          "updated_at": "2026-12-01T19:17:42Z",
+          "labels": [
+            "enhancement",
+            "model-support"
+          ]
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 82.3,
+        "stage": "build-now",
+        "angle": "Build an MCP registry, security checker, config generator, or compatibility layer.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 6.0,
+          "extensibility": 10.0,
+          "creator_fit": 0.0,
+          "open_surface": 5.3,
+          "novelty": 8.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": [
+          {
+            "number": 5911,
+            "title": "Model support request: inkling2_loop",
+            "url": "https://github.com/raullenchai/Rapid-MLX/issues/5911",
+            "state": "closed",
+            "comments": 7,
+            "reactions": 0,
+            "created_at": "2026-11-21T07:16:15Z",
+            "updated_at": "2026-12-01T19:17:42Z",
+            "labels": [
+              "enhancement",
+              "model-support"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "repo": {
+        "full_name": "OpenMontageInc/OpenMontage",
+        "name": "OpenMontage",
+        "owner": "OpenMontageInc",
+        "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
+        "url": "https://github.com/OpenMontageInc/OpenMontage",
+        "stars": 90323,
+        "forks": 12371,
+        "open_issues": 410,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "agentic-ai",
+          "ai",
+          "claude",
+          "copilot",
+          "cursor",
+          "elevenlabs",
+          "ffmpeg",
+          "flux",
+          "image-generation",
+          "open-source",
+          "openai",
+          "python",
+          "remotion",
+          "stable-diffusion",
+          "text-to-speech",
+          "text-to-video",
+          "video-generation",
+          "video-production"
+        ],
+        "created_at": "2026-03-29T15:23:22Z",
+        "pushed_at": "2026-12-18T17:19:47Z",
+        "query_label": "prompt-systems"
+      },
+      "issues": [
+        {
+          "number": 951,
+          "title": "[Video pilot 1] Prefix sums: the off-by-one bug explained with one visible range",
+          "url": "https://github.com/OpenMontageInc/OpenMontage/issues/951",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-14T22:27:57Z",
+          "updated_at": "2026-11-14T23:35:42Z",
+          "labels": []
+        },
+        {
+          "number": 952,
+          "title": "[Video pilot 2] Monotonic stack: why an equal temperature is not a warmer day",
+          "url": "https://github.com/OpenMontageInc/OpenMontage/issues/952",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-14T22:27:59Z",
+          "updated_at": "2026-11-14T23:35:43Z",
+          "labels": []
+        },
+        {
+          "number": 956,
+          "title": "[YouTube roadmap] Improve mobile teaching quality and test five focused video pilots",
+          "url": "https://github.com/OpenMontageInc/OpenMontage/issues/956",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-14T22:29:05Z",
+          "updated_at": "2026-11-14T23:35:14Z",
+          "labels": []
+        },
+        {
+          "number": 954,
+          "title": "[Video pilot 4] Demonstrate the difference between a team result and personal ownership in a STAR answer",
+          "url": "https://github.com/OpenMontageInc/OpenMontage/issues/954",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-14T22:28:03Z",
+          "updated_at": "2026-11-14T23:35:46Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 82.2,
+        "stage": "build-now",
+        "angle": "Build a narrow companion tool that solves one recurring issue outside the upstream roadmap.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 9.8,
+          "velocity_proxy": 18.0,
+          "issue_demand": 3.5,
+          "extensibility": 12.0,
+          "creator_fit": 4.0,
+          "open_surface": 8.0,
+          "novelty": 8.0,
+          "saturation_penalty": 6.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": [
+          {
+            "number": 956,
+            "title": "[YouTube roadmap] Improve mobile teaching quality and test five focused video pilots",
+            "url": "https://github.com/OpenMontageInc/OpenMontage/issues/956",
+            "state": "closed",
+            "comments": 1,
+            "reactions": 0,
+            "created_at": "2026-11-14T22:29:05Z",
+            "updated_at": "2026-11-14T23:35:14Z",
+            "labels": []
+          }
+        ]
+      }
+    },
+    {
+      "repo": {
+        "full_name": "sickn33/agentic-awesome-skills",
+        "name": "agentic-awesome-skills",
+        "owner": "sickn33",
+        "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "url": "https://github.com/sickn33/agentic-awesome-skills",
+        "stars": 53861,
+        "forks": 7739,
+        "open_issues": 11,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "agentic-skills",
+          "ai-agent-skills",
+          "ai-agents",
+          "ai-coding",
+          "ai-workflows",
+          "antigravity",
+          "antigravity-skills",
+          "claude-code",
+          "claude-code-skills",
+          "codex-cli",
+          "codex-skills",
+          "cursor",
+          "cursor-skills",
+          "developer-tools",
+          "gemini-cli",
+          "gemini-skills",
+          "kiro",
+          "mcp",
+          "skill-library"
+        ],
+        "created_at": "2026-01-14T17:48:09Z",
+        "pushed_at": "2026-12-22T08:19:33Z",
+        "query_label": "agent-skills"
+      },
+      "issues": [
+        {
+          "number": 2437,
+          "title": "Suggest: add Claude Skills Directory as an Additional Source",
+          "url": "https://github.com/sickn33/agentic-awesome-skills/issues/2437",
+          "state": "closed",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-11-20T11:51:32Z",
+          "updated_at": "2026-11-23T07:00:44Z",
+          "labels": []
+        },
+        {
+          "number": 3007,
+          "title": "Suggestion: six portable production skills plus a 2,096-page skill catalog",
+          "url": "https://github.com/sickn33/agentic-awesome-skills/issues/3007",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-12-10T17:49:54Z",
+          "updated_at": "2026-12-13T12:40:37Z",
+          "labels": []
+        },
+        {
+          "number": 2317,
+          "title": "[BUG] Codex plugin add rejects AAS bundles with conflicting manifest names",
+          "url": "https://github.com/sickn33/agentic-awesome-skills/issues/2317",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-10T11:40:35Z",
+          "updated_at": "2026-11-11T08:40:01Z",
+          "labels": []
+        },
+        {
+          "number": 2755,
+          "title": "[REQ] Update ai-code-review-triage to upstream v2.0.0 (renamed looks-good-to-ai)",
+          "url": "https://github.com/sickn33/agentic-awesome-skills/issues/2755",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-12-04T04:36:40Z",
+          "updated_at": "2026-12-04T08:08:58Z",
+          "labels": [
+            "enhancement"
+          ]
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 81.6,
+        "stage": "build-now",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 8.2,
+          "extensibility": 14.0,
+          "creator_fit": 0.0,
+          "open_surface": 4.3,
+          "novelty": 8.0,
+          "saturation_penalty": 6.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": [
+          {
+            "number": 2437,
+            "title": "Suggest: add Claude Skills Directory as an Additional Source",
+            "url": "https://github.com/sickn33/agentic-awesome-skills/issues/2437",
+            "state": "closed",
+            "comments": 3,
+            "reactions": 0,
+            "created_at": "2026-11-20T11:51:32Z",
+            "updated_at": "2026-11-23T07:00:44Z",
+            "labels": []
+          },
+          {
+            "number": 3007,
+            "title": "Suggestion: six portable production skills plus a 2,096-page skill catalog",
+            "url": "https://github.com/sickn33/agentic-awesome-skills/issues/3007",
+            "state": "closed",
+            "comments": 2,
+            "reactions": 0,
+            "created_at": "2026-12-10T17:49:54Z",
+            "updated_at": "2026-12-13T12:40:37Z",
+            "labels": []
+          }
+        ]
+      }
+    },
+    {
+      "repo": {
+        "full_name": "obra/superpowers",
+        "name": "superpowers",
+        "owner": "obra",
+        "description": "An agentic skills framework & software development methodology that works.",
+        "url": "https://github.com/obra/superpowers",
+        "stars": 342032,
+        "forks": 30315,
+        "open_issues": 243,
+        "language": "Shell",
+        "topics": [
+          "ai",
+          "brainstorming",
+          "coding",
+          "obra",
+          "sdlc",
+          "skills",
+          "subagent-driven-development",
+          "superpowers"
+        ],
+        "created_at": "2025-10-09T19:45:18Z",
+        "pushed_at": "2026-12-18T17:52:18Z",
+        "query_label": "agent-skills"
+      },
+      "issues": [
+        {
+          "number": 2751,
+          "title": "Feature request: event-driven waiting + parallel dispatch for independent subagent tasks",
+          "url": "https://github.com/obra/superpowers/issues/2751",
+          "state": "closed",
+          "comments": 4,
+          "reactions": 0,
+          "created_at": "2026-11-26T19:01:49Z",
+          "updated_at": "2026-12-09T19:52:23Z",
+          "labels": [
+            "duplicate",
+            "enhancement",
+            "skill:dispatching-parallel-agents",
+            "skill:subagent-driven-development"
+          ]
+        },
+        {
+          "number": 2699,
+          "title": "using-superpowers: pressure wording over-triggers skills on current Claude models",
+          "url": "https://github.com/obra/superpowers/issues/2699",
+          "state": "closed",
+          "comments": 4,
+          "reactions": 0,
+          "created_at": "2026-11-14T11:58:26Z",
+          "updated_at": "2026-12-16T18:47:28Z",
+          "labels": []
+        },
+        {
+          "number": 2723,
+          "title": "superpowers: executing-plans helpers still exec sibling scripts directly, so Native execution fails where exec bits are stripped",
+          "url": "https://github.com/obra/superpowers/issues/2723",
+          "state": "closed",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-11-21T02:06:59Z",
+          "updated_at": "2026-12-09T19:52:00Z",
+          "labels": [
+            "bug",
+            "skill:executing-plans",
+            "issue-template-rules-ignored"
+          ]
+        },
+        {
+          "number": 2703,
+          "title": "Dev of Souveraine - just reporting one of my users wanted this working and... it's working just fine, so you can add Souveraine to the list of supported IDE's already.",
+          "url": "https://github.com/obra/superpowers/issues/2703",
+          "state": "closed",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-11-14T16:47:14Z",
+          "updated_at": "2026-12-09T20:50:21Z",
+          "labels": [
+            "enhancement",
+            "new-harness",
+            "issue-template-rules-ignored"
+          ]
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 80.7,
+        "stage": "build-now",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 9.8,
+          "velocity_proxy": 18.0,
+          "issue_demand": 13.9,
+          "extensibility": 11.0,
+          "creator_fit": 0.0,
+          "open_surface": 8.0,
+          "novelty": 5.0,
+          "saturation_penalty": 10.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "issue discussion shows demand",
+          "extension-shaped ecosystem",
+          "high saturation risk"
+        ],
+        "top_issues": [
+          {
+            "number": 2751,
+            "title": "Feature request: event-driven waiting + parallel dispatch for independent subagent tasks",
+            "url": "https://github.com/obra/superpowers/issues/2751",
+            "state": "closed",
+            "comments": 4,
+            "reactions": 0,
+            "created_at": "2026-11-26T19:01:49Z",
+            "updated_at": "2026-12-09T19:52:23Z",
+            "labels": [
+              "duplicate",
+              "enhancement",
+              "skill:dispatching-parallel-agents",
+              "skill:subagent-driven-development"
+            ]
+          },
+          {
+            "number": 2699,
+            "title": "using-superpowers: pressure wording over-triggers skills on current Claude models",
+            "url": "https://github.com/obra/superpowers/issues/2699",
+            "state": "closed",
+            "comments": 4,
+            "reactions": 0,
+            "created_at": "2026-11-14T11:58:26Z",
+            "updated_at": "2026-12-16T18:47:28Z",
+            "labels": []
+          },
+          {
+            "number": 2703,
+            "title": "Dev of Souveraine - just reporting one of my users wanted this working and... it's working just fine, so you can add Souveraine to the list of supported IDE's already.",
+            "url": "https://github.com/obra/superpowers/issues/2703",
+            "state": "closed",
+            "comments": 3,
+            "reactions": 0,
+            "created_at": "2026-11-14T16:47:14Z",
+            "updated_at": "2026-12-09T20:50:21Z",
+            "labels": [
+              "enhancement",
+              "new-harness",
+              "issue-template-rules-ignored"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "repo": {
+        "full_name": "AMAP-ML/LongHorizon-Harness",
+        "name": "LongHorizon-Harness",
+        "owner": "AMAP-ML",
+        "description": "The long-horizon computer-use harness. Run AI agents across desktop apps and the CLI for extended periods while preserving task state and making reliable progress on complex workflows. Features fresh-context execution, durable verified state, independent auditing, recoverable progress, and native Claude Code / Codex / OpenClaw integration.",
+        "url": "https://github.com/AMAP-ML/LongHorizon-Harness",
+        "stars": 1937,
+        "forks": 203,
+        "open_issues": 32,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "claude",
+          "claude-code",
+          "claude-plugin",
+          "cli",
+          "codex",
+          "codex-desktop",
+          "codex-plugin",
+          "cua",
+          "deepseek-harness",
+          "gui",
+          "harness",
+          "long-horizon",
+          "long-horizon-agents",
+          "longhorizon-harness",
+          "loop",
+          "loop-engineering"
+        ],
+        "created_at": "2026-08-04T04:30:58Z",
+        "pushed_at": "2026-12-01T07:50:15Z",
+        "query_label": "agent-native-cli"
+      },
+      "issues": [
+        {
+          "number": 96,
+          "title": "Proposal: benchmark and add an in-process Rust bridge for high-volume conversation/control-plane workloads",
+          "url": "https://github.com/AMAP-ML/LongHorizon-Harness/issues/96",
+          "state": "open",
+          "comments": 1,
+          "reactions": 1,
+          "created_at": "2026-11-16T12:24:06Z",
+          "updated_at": "2026-11-16T12:29:35Z",
+          "labels": []
+        },
+        {
+          "number": 98,
+          "title": "Auditor snapshot includes .git, so audits self-invalidate in any git repo",
+          "url": "https://github.com/AMAP-ML/LongHorizon-Harness/issues/98",
+          "state": "open",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-11-18T06:21:56Z",
+          "updated_at": "2026-11-18T06:21:56Z",
+          "labels": []
+        },
+        {
+          "number": 104,
+          "title": "Status view: roles skipped because an earlier role failed are shown as failed (\"Awaiting verification.\") instead of not run",
+          "url": "https://github.com/AMAP-ML/LongHorizon-Harness/issues/104",
+          "state": "open",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-12-18T00:20:09Z",
+          "updated_at": "2026-12-18T00:20:09Z",
+          "labels": []
+        },
+        {
+          "number": 106,
+          "title": "Feature: let resume/retry change the agent or model of a role (e.g. after a quota or auth failure)",
+          "url": "https://github.com/AMAP-ML/LongHorizon-Harness/issues/106",
+          "state": "open",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-12-18T00:20:32Z",
+          "updated_at": "2026-12-18T00:20:32Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 80.7,
+        "stage": "build-now",
+        "angle": "Build an agent-native CLI wrapper with JSON output, examples, and deterministic workflows.",
+        "scores": {
+          "heat": 24.3,
+          "freshness": 8.2,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 14.0,
+          "creator_fit": 0.0,
+          "open_surface": 6.1,
+          "novelty": 10.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "rohitg00/pro-workflow",
+        "name": "pro-workflow",
+        "owner": "rohitg00",
+        "description": "Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills.",
+        "url": "https://github.com/rohitg00/pro-workflow",
+        "stars": 2994,
+        "forks": 301,
+        "open_issues": 36,
+        "language": "JavaScript",
+        "topics": [
+          "agent-orchestration",
+          "ai-agents",
+          "ai-coding",
+          "ai-workflow",
+          "claude",
+          "claude-code",
+          "claude-code-plugin",
+          "claude-code-skills",
+          "claude-skills",
+          "codex",
+          "context-engineering",
+          "cursor",
+          "developer-tools",
+          "gemini-cli",
+          "hooks",
+          "productivity",
+          "self-correction",
+          "workflow",
+          "worktrees"
+        ],
+        "created_at": "2026-02-01T19:47:29Z",
+        "pushed_at": "2026-12-12T19:21:11Z",
+        "query_label": "context-engineering"
+      },
+      "issues": [
+        {
+          "number": 126,
+          "title": "Session counters never update: session-start/session-end/quality-gate key sessions by process.ppid instead of the hook's session_id",
+          "url": "https://github.com/rohitg00/pro-workflow/issues/126",
+          "state": "open",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-12-03T10:52:24Z",
+          "updated_at": "2026-12-03T10:52:24Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 80.5,
+        "stage": "build-now",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 9.2,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 14.0,
+          "creator_fit": 0.0,
+          "open_surface": 6.3,
+          "novelty": 8.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "samugit83/redamon",
+        "name": "redamon",
+        "owner": "samugit83",
+        "description": "Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent.",
+        "url": "https://github.com/samugit83/redamon",
+        "stars": 3891,
+        "forks": 864,
+        "open_issues": 10,
+        "language": "Python",
+        "topics": [
+          "agentic-ai",
+          "ai",
+          "ai-penetration-testing",
+          "ai-pentesting",
+          "autonomous-agents",
+          "bug-bounty",
+          "cybersecurity",
+          "ethical-hacking",
+          "ethical-hacking-tools",
+          "exploitation",
+          "kali-linux",
+          "llm-agents",
+          "mcp",
+          "metasploit",
+          "neo4j",
+          "osint",
+          "penetration-testing",
+          "penetration-testing-tools",
+          "red-team",
+          "skills"
+        ],
+        "created_at": "2025-12-29T14:59:18Z",
+        "pushed_at": "2026-12-18T18:52:48Z",
+        "query_label": "mcp-tools"
+      },
+      "issues": [
+        {
+          "number": 238,
+          "title": "[Bug] Nuclei fails to start vuln scan",
+          "url": "https://github.com/samugit83/redamon/issues/238",
+          "state": "closed",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-11-16T21:21:44Z",
+          "updated_at": "2026-11-16T21:58:45Z",
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 271,
+          "title": "The update to v8.0.6 did NOT finish, GVM pull failed",
+          "url": "https://github.com/samugit83/redamon/issues/271",
+          "state": "closed",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-12-15T21:43:18Z",
+          "updated_at": "2026-12-18T16:09:34Z",
+          "labels": []
+        },
+        {
+          "number": 242,
+          "title": "[Bug] Token usage inflated ~10,000× for openai_compatible providers that report usage on every stream chunk",
+          "url": "https://github.com/samugit83/redamon/issues/242",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-11-22T20:51:52Z",
+          "updated_at": "2026-11-25T12:37:13Z",
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 264,
+          "title": "[Bug] DNS resolution breaks when the host VPN blocks public resolvers (pinned sandbox DNS + dead resolver lists)",
+          "url": "https://github.com/samugit83/redamon/issues/264",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-12-08T18:45:39Z",
+          "updated_at": "2026-12-09T18:21:07Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 78.9,
+        "stage": "probe-this-week",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 9.8,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 14.0,
+          "creator_fit": 0.0,
+          "open_surface": 4.2,
+          "novelty": 8.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "apify/apify-mcp-server",
+        "name": "apify-mcp-server",
+        "owner": "apify",
+        "description": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.",
+        "url": "https://github.com/apify/apify-mcp-server",
+        "stars": 21973,
+        "forks": 562,
+        "open_issues": 288,
+        "language": "TypeScript",
+        "topics": [
+          "agents",
+          "ai",
+          "mcp",
+          "mcp-server"
+        ],
+        "created_at": "2025-01-02T15:43:09Z",
+        "pushed_at": "2026-12-22T08:55:59Z",
+        "query_label": "mcp-tools"
+      },
+      "issues": [
+        {
+          "number": 2040,
+          "title": "Evals: failures found while reducing the pr cases that no case covers",
+          "url": "https://github.com/apify/apify-mcp-server/issues/2040",
+          "state": "open",
+          "comments": 9,
+          "reactions": 0,
+          "created_at": "2026-12-13T07:50:50Z",
+          "updated_at": "2026-12-21T20:38:43Z",
+          "labels": [
+            "t-ai"
+          ]
+        },
+        {
+          "number": 2053,
+          "title": "Eval check: no anti-bot, proxy or bypass wording in served text",
+          "url": "https://github.com/apify/apify-mcp-server/issues/2053",
+          "state": "open",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-12-15T08:59:22Z",
+          "updated_at": "2026-12-21T14:12:21Z",
+          "labels": [
+            "t-ai",
+            "product"
+          ]
+        },
+        {
+          "number": 1976,
+          "title": "Recursive `$ref: \"#/properties/body\"` in `anyJsonBodySchema` Causes HTTP 400 on Strict LLM Tool-Calling APIs (Breaks All Default Sessions)",
+          "url": "https://github.com/apify/apify-mcp-server/issues/1976",
+          "state": "open",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-12-01T03:17:51Z",
+          "updated_at": "2026-12-11T15:09:35Z",
+          "labels": []
+        },
+        {
+          "number": 2006,
+          "title": "401 response does not point clients to the OAuth sign-in",
+          "url": "https://github.com/apify/apify-mcp-server/issues/2006",
+          "state": "open",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-12-07T10:56:21Z",
+          "updated_at": "2026-12-11T15:07:49Z",
+          "labels": [
+            "t-ai"
+          ]
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 78.0,
+        "stage": "probe-this-week",
+        "angle": "Build an MCP registry, security checker, config generator, or compatibility layer.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 12.0,
+          "creator_fit": 0.0,
+          "open_surface": 8.0,
+          "novelty": 5.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "moltis-org/moltis",
+        "name": "moltis",
+        "owner": "moltis-org",
+        "description": "A secure persistent personal agent server in Rust. One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, WhatsApp, Discord, Teams, and MCP tools. Secure by design, runs on your hardware.",
+        "url": "https://github.com/moltis-org/moltis",
+        "stars": 3031,
+        "forks": 377,
+        "open_issues": 121,
+        "language": "Rust",
+        "topics": [
+          "ai-agent",
+          "ai-assistant",
+          "clawdbot",
+          "llm",
+          "mcp",
+          "openclaw",
+          "rust",
+          "sandbox",
+          "self-hosted",
+          "single-binary",
+          "telegram-bot",
+          "voice-assistant"
+        ],
+        "created_at": "2026-01-29T19:36:31Z",
+        "pushed_at": "2026-12-22T05:40:39Z",
+        "query_label": "mcp-tools"
+      },
+      "issues": [
+        {
+          "number": 1333,
+          "title": "[Bug]: Matrix: Preserve direct-chat classification so operators can use tools in 1:1 DMs",
+          "url": "https://github.com/moltis-org/moltis/issues/1333",
+          "state": "open",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-12-03T17:29:37Z",
+          "updated_at": "2026-12-03T17:31:46Z",
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 1332,
+          "title": "[Bug]: openai-codex provider sends no prompt_cache_key, prompt cache almost never hits on gpt-6.2 models",
+          "url": "https://github.com/moltis-org/moltis/issues/1332",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-12-02T22:22:31Z",
+          "updated_at": "2026-12-07T07:10:31Z",
+          "labels": []
+        },
+        {
+          "number": 1398,
+          "title": "[Model]: Agent says it updated my tracker file, but no edit was made",
+          "url": "https://github.com/moltis-org/moltis/issues/1398",
+          "state": "open",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-12-18T06:35:05Z",
+          "updated_at": "2026-12-18T06:35:05Z",
+          "labels": []
+        },
+        {
+          "number": 1410,
+          "title": "[Bug]: Tool call `function.name` replaced by session metadata — \"unknown tool: _accept_language\"",
+          "url": "https://github.com/moltis-org/moltis/issues/1410",
+          "state": "open",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-12-20T06:04:49Z",
+          "updated_at": "2026-12-20T06:04:49Z",
+          "labels": [
+            "bug"
+          ]
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 78.0,
+        "stage": "probe-this-week",
+        "angle": "Build an MCP registry, security checker, config generator, or compatibility layer.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 7.0,
+          "creator_fit": 2.0,
+          "open_surface": 8.0,
+          "novelty": 8.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "tt-a1i/archify",
+        "name": "archify",
+        "owner": "tt-a1i",
+        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+        "url": "https://github.com/tt-a1i/archify",
+        "stars": 113128,
+        "forks": 7783,
+        "open_issues": 400,
+        "language": "JavaScript",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "architecture-diagram",
+          "claude-code",
+          "claude-skills",
+          "code-analysis",
+          "codex",
+          "coding-agents",
+          "deepseek-harness",
+          "developer-tools",
+          "diagrams",
+          "diagrams-as-code",
+          "dsh-plugin",
+          "flowchart",
+          "llm",
+          "mermaid",
+          "opencode",
+          "software-architecture",
+          "system-design",
+          "visualization"
+        ],
+        "created_at": "2026-04-15T05:27:37Z",
+        "pushed_at": "2026-12-22T02:34:23Z",
+        "query_label": "claude-code-skills"
+      },
+      "issues": [
+        {
+          "number": 1836,
+          "title": "[Proposal]: C# and Lua adapters for Code Analysis (Unity + Lua game projects)",
+          "url": "https://github.com/tt-a1i/archify/issues/1836",
+          "state": "open",
+          "comments": 16,
+          "reactions": 0,
+          "created_at": "2026-12-15T14:46:05Z",
+          "updated_at": "2026-12-19T16:01:44Z",
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 1553,
+          "title": "[Bug]: Code Analysis fails on a large TypeScript monorepo (unresolvable nested tsconfig, OOM, Invalid string length)",
+          "url": "https://github.com/tt-a1i/archify/issues/1553",
+          "state": "open",
+          "comments": 7,
+          "reactions": 0,
+          "created_at": "2026-12-01T19:52:49Z",
+          "updated_at": "2026-12-14T04:29:54Z",
+          "labels": []
+        },
+        {
+          "number": 1824,
+          "title": "[Proposal]: Let an external source count findings only on their primary location's component",
+          "url": "https://github.com/tt-a1i/archify/issues/1824",
+          "state": "closed",
+          "comments": 5,
+          "reactions": 0,
+          "created_at": "2026-12-14T14:11:28Z",
+          "updated_at": "2026-12-16T01:24:09Z",
+          "labels": [
+            "enhancement",
+            "accepted"
+          ]
+        },
+        {
+          "number": 1468,
+          "title": "finalize explainer takes about 10 s for an 11-view page",
+          "url": "https://github.com/tt-a1i/archify/issues/1468",
+          "state": "open",
+          "comments": 5,
+          "reactions": 0,
+          "created_at": "2026-11-23T11:24:19Z",
+          "updated_at": "2026-12-05T06:10:34Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 77.0,
+        "stage": "probe-this-week",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 14.0,
+          "creator_fit": 4.0,
+          "open_surface": 8.0,
+          "novelty": 8.0,
+          "saturation_penalty": 10.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps",
+          "high saturation risk"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "headroomlabs-ai/headroom",
+        "name": "headroom",
+        "owner": "headroomlabs-ai",
+        "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+        "url": "https://github.com/headroomlabs-ai/headroom",
+        "stars": 82443,
+        "forks": 6555,
+        "open_issues": 398,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai",
+          "anthropic",
+          "claude-code",
+          "compression",
+          "context-engineering",
+          "context-window",
+          "cursor",
+          "fastapi",
+          "langchain",
+          "llm",
+          "mcp",
+          "openai",
+          "prompt-engineering",
+          "proxy",
+          "python",
+          "rag",
+          "token-optimization",
+          "tokens",
+          "typescript"
+        ],
+        "created_at": "2026-01-07T19:58:51Z",
+        "pushed_at": "2026-12-22T06:38:50Z",
+        "query_label": "mcp-tools"
+      },
+      "issues": [
+        {
+          "number": 5234,
+          "title": "Claude Code auto mode: server-side safety check is not passed through the proxy",
+          "url": "https://github.com/headroomlabs-ai/headroom/issues/5234",
+          "state": "open",
+          "comments": 6,
+          "reactions": 3,
+          "created_at": "2026-12-08T11:56:54Z",
+          "updated_at": "2026-12-11T05:17:53Z",
+          "labels": []
+        },
+        {
+          "number": 4909,
+          "title": "[BUG] CI test (3) fails intermittently: two new HNSW tests error instead of skipping when the hnswlib probe fails",
+          "url": "https://github.com/headroomlabs-ai/headroom/issues/4909",
+          "state": "closed",
+          "comments": 4,
+          "reactions": 0,
+          "created_at": "2026-11-17T16:40:23Z",
+          "updated_at": "2026-11-20T15:19:01Z",
+          "labels": []
+        },
+        {
+          "number": 5092,
+          "title": "Claude Code OAuth + prompt caching: understanding low effective savings and ledger pricing discrepancies",
+          "url": "https://github.com/headroomlabs-ai/headroom/issues/5092",
+          "state": "open",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-11-30T20:20:50Z",
+          "updated_at": "2026-12-01T21:05:58Z",
+          "labels": []
+        },
+        {
+          "number": 4950,
+          "title": "init claude: proxy routing silently disables Claude Code Remote Control",
+          "url": "https://github.com/headroomlabs-ai/headroom/issues/4950",
+          "state": "open",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-11-19T10:04:27Z",
+          "updated_at": "2026-12-04T03:29:37Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 77.0,
+        "stage": "probe-this-week",
+        "angle": "Build an MCP registry, security checker, config generator, or compatibility layer.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 14.0,
+          "creator_fit": 0.0,
+          "open_surface": 8.0,
+          "novelty": 8.0,
+          "saturation_penalty": 6.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "microsoft/intelligent-terminal",
+        "name": "intelligent-terminal",
+        "owner": "microsoft",
+        "description": "A fork of Windows Terminal with native agent integration, right in your command line.",
+        "url": "https://github.com/microsoft/intelligent-terminal",
+        "stars": 2390,
+        "forks": 197,
+        "open_issues": 153,
+        "language": "C++",
+        "topics": [
+          "acp",
+          "agent",
+          "agent-client-protocol",
+          "agentic-ai",
+          "ai",
+          "cli",
+          "command-line",
+          "console",
+          "copilot",
+          "terminal",
+          "windows",
+          "windows-terminal"
+        ],
+        "created_at": "2026-05-18T10:57:07Z",
+        "pushed_at": "2026-12-22T06:12:16Z",
+        "query_label": "agent-native-cli"
+      },
+      "issues": [
+        {
+          "number": 1396,
+          "title": "[aw] Detection Runs",
+          "url": "https://github.com/microsoft/intelligent-terminal/issues/1396",
+          "state": "open",
+          "comments": 12,
+          "reactions": 0,
+          "created_at": "2026-11-13T02:23:21Z",
+          "updated_at": "2026-12-21T09:50:42Z",
+          "labels": [
+            "Needs-Triage",
+            "Needs-Tag-Fix",
+            "agentic-workflows"
+          ]
+        },
+        {
+          "number": 1387,
+          "title": "[aw] Detection Runs",
+          "url": "https://github.com/microsoft/intelligent-terminal/issues/1387",
+          "state": "closed",
+          "comments": 7,
+          "reactions": 0,
+          "created_at": "2026-11-12T06:39:33Z",
+          "updated_at": "2026-11-13T01:15:06Z",
+          "labels": [
+            "Needs-Triage",
+            "Needs-Tag-Fix",
+            "agentic-workflows"
+          ]
+        },
+        {
+          "number": 1425,
+          "title": "Claude Code `idle_prompt` notifications mark sessions as \"Waiting for input\"",
+          "url": "https://github.com/microsoft/intelligent-terminal/issues/1425",
+          "state": "closed",
+          "comments": 5,
+          "reactions": 0,
+          "created_at": "2026-11-19T10:25:33Z",
+          "updated_at": "2026-12-21T05:14:19Z",
+          "labels": [
+            "Needs-Triage",
+            "Needs-Tag-Fix"
+          ]
+        },
+        {
+          "number": 1406,
+          "title": "wt-agent-hooks (antigravity): PreToolUse hook outputs invalid JSON ({decision:ask}) on Windows and breaks all tool calls",
+          "url": "https://github.com/microsoft/intelligent-terminal/issues/1406",
+          "state": "closed",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-11-13T19:54:17Z",
+          "updated_at": "2026-11-20T12:47:14Z",
+          "labels": [
+            "Needs-Triage",
+            "Needs-Tag-Fix"
+          ]
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 76.9,
+        "stage": "probe-this-week",
+        "angle": "Build an agent-native CLI wrapper with JSON output, examples, and deterministic workflows.",
+        "scores": {
+          "heat": 24.9,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 8.0,
+          "creator_fit": 0.0,
+          "open_surface": 8.0,
+          "novelty": 8.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "blader/humanizer",
+        "name": "humanizer",
+        "owner": "blader",
+        "description": "Agent skill that removes signs of AI-generated writing from text",
+        "url": "https://github.com/blader/humanizer",
+        "stars": 83384,
+        "forks": 6655,
+        "open_issues": 9,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "ai-humanizer",
+          "ai-writing",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "cursor",
+          "humanize-ai-text",
+          "humanizer",
+          "llm",
+          "prompt-engineering",
+          "writing-tools"
+        ],
+        "created_at": "2026-01-18T05:30:15Z",
+        "pushed_at": "2026-12-19T23:47:48Z",
+        "query_label": "codex-skills"
+      },
+      "issues": [
+        {
+          "number": 361,
+          "title": "Would you accept Brazilian Portuguese rules as references/pt-BR.md?",
+          "url": "https://github.com/blader/humanizer/issues/361",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-11-29T14:14:48Z",
+          "updated_at": "2026-12-13T04:36:19Z",
+          "labels": []
+        },
+        {
+          "number": 336,
+          "title": "npx skills install copies the whole repo, not just the skill",
+          "url": "https://github.com/blader/humanizer/issues/336",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-12T09:32:50Z",
+          "updated_at": "2026-11-19T10:08:07Z",
+          "labels": []
+        },
+        {
+          "number": 341,
+          "title": "4.0.0 drops the no-fabrication rule, and the pattern 17 example brings back the invented NYT interview from #187",
+          "url": "https://github.com/blader/humanizer/issues/341",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-18T07:45:54Z",
+          "updated_at": "2026-11-19T10:07:46Z",
+          "labels": []
+        },
+        {
+          "number": 355,
+          "title": "unable to install",
+          "url": "https://github.com/blader/humanizer/issues/355",
+          "state": "open",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-24T16:48:11Z",
+          "updated_at": "2026-12-13T04:36:15Z",
+          "labels": [
+            "bug"
+          ]
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 76.3,
+        "stage": "probe-this-week",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 9.8,
+          "velocity_proxy": 18.0,
+          "issue_demand": 3.5,
+          "extensibility": 14.0,
+          "creator_fit": 0.0,
+          "open_surface": 4.0,
+          "novelty": 8.0,
+          "saturation_penalty": 6.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": [
+          {
+            "number": 336,
+            "title": "npx skills install copies the whole repo, not just the skill",
+            "url": "https://github.com/blader/humanizer/issues/336",
+            "state": "closed",
+            "comments": 1,
+            "reactions": 0,
+            "created_at": "2026-11-12T09:32:50Z",
+            "updated_at": "2026-11-19T10:08:07Z",
+            "labels": []
+          }
+        ]
+      }
+    },
+    {
+      "repo": {
+        "full_name": "K-Dense-AI/scientific-agent-skills",
+        "name": "scientific-agent-skills",
+        "owner": "K-Dense-AI",
+        "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "stars": 61316,
+        "forks": 5337,
+        "open_issues": 124,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "ai-scientist",
+          "bioinformatics",
+          "chemoinformatics",
+          "claude",
+          "claude-skills",
+          "claudecode",
+          "clinical-research",
+          "computational-biology",
+          "data-analysis",
+          "drug-discovery",
+          "genomics",
+          "materials-science",
+          "metabolomics",
+          "proteomics",
+          "scientific-computing",
+          "scientific-visualization"
+        ],
+        "created_at": "2025-10-19T20:54:15Z",
+        "pushed_at": "2026-12-21T09:16:34Z",
+        "query_label": "agent-skills"
+      },
+      "issues": [
+        {
+          "number": 408,
+          "title": "[Bug]: Literature review sign-in instructions only check login status",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/issues/408",
+          "state": "open",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-12-18T09:33:42Z",
+          "updated_at": "2026-12-22T05:36:23Z",
+          "labels": []
+        },
+        {
+          "number": 407,
+          "title": "[Improve]: Sample size guidance may omit a range of plausible estimates",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/issues/407",
+          "state": "open",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-12-18T09:31:41Z",
+          "updated_at": "2026-12-22T05:35:20Z",
+          "labels": []
+        },
+        {
+          "number": 370,
+          "title": "[Bug]: citation-management exits 0 after detecting a high-severity duplicate DOI",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/issues/370",
+          "state": "open",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-11-11T05:38:17Z",
+          "updated_at": "2026-11-11T05:38:17Z",
+          "labels": []
+        },
+        {
+          "number": 371,
+          "title": "[Improve]: alphagenome — model imports use alphagenome.models.dna_client, which SDK 2.0.0 removed; no AlphaGenome 2 coverage",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/issues/371",
+          "state": "open",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-11-13T01:31:52Z",
+          "updated_at": "2026-11-13T01:31:52Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 76.0,
+        "stage": "probe-this-week",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 14.0,
+          "creator_fit": 2.0,
+          "open_surface": 8.0,
+          "novelty": 5.0,
+          "saturation_penalty": 6.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "Leonxlnx/taste-skill",
+        "name": "taste-skill",
+        "owner": "Leonxlnx",
+        "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+        "url": "https://github.com/Leonxlnx/taste-skill",
+        "stars": 132215,
+        "forks": 9004,
+        "open_issues": 53,
+        "language": "JavaScript",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "anti-slop",
+          "claude-code",
+          "codex",
+          "cursor",
+          "design-system",
+          "frontend",
+          "landing-page",
+          "ui-design",
+          "web-design"
+        ],
+        "created_at": "2026-02-19T21:44:05Z",
+        "pushed_at": "2026-12-22T08:33:42Z",
+        "query_label": "agent-skills"
+      },
+      "issues": [
+        {
+          "number": 251,
+          "title": "Security Concern: Critical Risk Flags in library/sites.json, External References, and Agent Execution Behavior",
+          "url": "https://github.com/Leonxlnx/taste-skill/issues/251",
+          "state": "open",
+          "comments": 5,
+          "reactions": 4,
+          "created_at": "2026-12-07T13:30:20Z",
+          "updated_at": "2026-12-17T22:34:28Z",
+          "labels": []
+        },
+        {
+          "number": 208,
+          "title": "Kit scripts write English UI text regardless of `<html lang>`",
+          "url": "https://github.com/Leonxlnx/taste-skill/issues/208",
+          "state": "open",
+          "comments": 4,
+          "reactions": 0,
+          "created_at": "2026-11-15T10:44:56Z",
+          "updated_at": "2026-11-30T11:01:06Z",
+          "labels": []
+        },
+        {
+          "number": 243,
+          "title": "Unable to Add Taste Skill Marketplace in Claude Web - 1 Plugin Failed Validation",
+          "url": "https://github.com/Leonxlnx/taste-skill/issues/243",
+          "state": "open",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-12-02T08:47:55Z",
+          "updated_at": "2026-12-14T03:32:57Z",
+          "labels": []
+        },
+        {
+          "number": 260,
+          "title": "2.5.1: five bugs in the checker and the assets",
+          "url": "https://github.com/Leonxlnx/taste-skill/issues/260",
+          "state": "open",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-12-11T22:55:35Z",
+          "updated_at": "2026-12-22T07:19:45Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 75.9,
+        "stage": "probe-this-week",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 14.0,
+          "creator_fit": 4.0,
+          "open_surface": 6.9,
+          "novelty": 8.0,
+          "saturation_penalty": 10.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps",
+          "high saturation risk"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "affaan-m/ECC",
+        "name": "ECC",
+        "owner": "affaan-m",
+        "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "url": "https://github.com/affaan-m/ECC",
+        "stars": 326509,
+        "forks": 47670,
+        "open_issues": 213,
+        "language": "JavaScript",
+        "topics": [
+          "ai-agents",
+          "anthropic",
+          "claude",
+          "claude-code",
+          "developer-tools",
+          "llm",
+          "mcp",
+          "productivity"
+        ],
+        "created_at": "2026-01-18T00:51:51Z",
+        "pushed_at": "2026-12-22T09:04:52Z",
+        "query_label": "claude-code-skills"
+      },
+      "issues": [
+        {
+          "number": 4286,
+          "title": "continuous-learning-v2: feedback from a 10-day trial — auto-injected instincts reinforce themselves; we moved to a curated allowlist (looking for your view)",
+          "url": "https://github.com/affaan-m/ECC/issues/4286",
+          "state": "open",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-12-14T12:06:45Z",
+          "updated_at": "2026-12-14T18:37:00Z",
+          "labels": []
+        },
+        {
+          "number": 4091,
+          "title": "Fact-Forcing Gate rejects the same PowerShell operation again after a long session gap",
+          "url": "https://github.com/affaan-m/ECC/issues/4091",
+          "state": "open",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-11-21T21:09:48Z",
+          "updated_at": "2026-12-15T22:11:02Z",
+          "labels": []
+        },
+        {
+          "number": 4160,
+          "title": "observe.sh: stale .observer-signal-counter.lock is never reclaimed; pre:observe hook times out on Windows",
+          "url": "https://github.com/affaan-m/ECC/issues/4160",
+          "state": "open",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-11-26T09:00:15Z",
+          "updated_at": "2026-12-21T14:02:39Z",
+          "labels": []
+        },
+        {
+          "number": 4420,
+          "title": "[Copilot]",
+          "url": "https://github.com/affaan-m/ECC/issues/4420",
+          "state": "open",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-12-21T06:42:02Z",
+          "updated_at": "2026-12-21T06:42:29Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 75.0,
+        "stage": "probe-this-week",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 14.0,
+          "creator_fit": 2.0,
+          "open_surface": 8.0,
+          "novelty": 8.0,
+          "saturation_penalty": 10.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps",
+          "high saturation risk"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "elder-plinius/CL4R1T4S",
+        "name": "CL4R1T4S",
+        "owner": "elder-plinius",
+        "description": "LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! 👐",
+        "url": "https://github.com/elder-plinius/CL4R1T4S",
+        "stars": 54265,
+        "forks": 11257,
+        "open_issues": 122,
+        "language": "",
+        "topics": [
+          "agents",
+          "ai",
+          "chatgpt",
+          "gemini",
+          "google",
+          "grok",
+          "hacking",
+          "leak",
+          "leaked",
+          "openai",
+          "prompt",
+          "prompt-engineering",
+          "prompts",
+          "red-team",
+          "red-teaming",
+          "system",
+          "system-info",
+          "system-prompts",
+          "tools",
+          "transparency"
+        ],
+        "created_at": "2025-03-04T20:03:16Z",
+        "pushed_at": "2026-12-21T23:34:55Z",
+        "query_label": "prompt-systems"
+      },
+      "issues": [
+        {
+          "number": 169,
+          "title": "SkillSpector flags the prompt files as CRITICAL (all false positives) — and a question about the README block",
+          "url": "https://github.com/elder-plinius/CL4R1T4S/issues/169",
+          "state": "open",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-11-10T15:21:22Z",
+          "updated_at": "2026-11-10T15:21:22Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 75.0,
+        "stage": "probe-this-week",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 3.0,
+          "extensibility": 12.0,
+          "creator_fit": 0.0,
+          "open_surface": 8.0,
+          "novelty": 5.0,
+          "saturation_penalty": 6.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem"
+        ],
+        "top_issues": [
+          {
+            "number": 169,
+            "title": "SkillSpector flags the prompt files as CRITICAL (all false positives) — and a question about the README block",
+            "url": "https://github.com/elder-plinius/CL4R1T4S/issues/169",
+            "state": "open",
+            "comments": 0,
+            "reactions": 0,
+            "created_at": "2026-11-10T15:21:22Z",
+            "updated_at": "2026-11-10T15:21:22Z",
+            "labels": []
+          }
+        ]
+      }
+    },
+    {
+      "repo": {
+        "full_name": "Graphify-Labs/graphify",
+        "name": "graphify",
+        "owner": "Graphify-Labs",
+        "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+        "url": "https://github.com/Graphify-Labs/graphify",
+        "stars": 163734,
+        "forks": 15838,
+        "open_issues": 2067,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "antigravity",
+          "ast",
+          "claude-code",
+          "code-analysis",
+          "code-search",
+          "codex",
+          "cursor",
+          "developer-tools",
+          "gemini",
+          "graphify",
+          "graphrag",
+          "knowledge-graph",
+          "leiden",
+          "llm",
+          "mcp",
+          "openclaw",
+          "rag",
+          "skills",
+          "tree-sitter"
+        ],
+        "created_at": "2026-04-03T15:49:07Z",
+        "pushed_at": "2026-12-20T21:13:47Z",
+        "query_label": "claude-code-skills"
+      },
+      "issues": [
+        {
+          "number": 5320,
+          "title": "VB.NET: qualified calls to modules/types in other files are dropped; multi-line string literals and `ByVal Optional` break parsing of the whole file",
+          "url": "https://github.com/Graphify-Labs/graphify/issues/5320",
+          "state": "open",
+          "comments": 9,
+          "reactions": 0,
+          "created_at": "2026-11-18T16:29:57Z",
+          "updated_at": "2026-11-23T18:00:30Z",
+          "labels": []
+        },
+        {
+          "number": 5735,
+          "title": "Add a VB6 (classic Visual Basic 6) extractor: .frm, .bas, .cls",
+          "url": "https://github.com/Graphify-Labs/graphify/issues/5735",
+          "state": "open",
+          "comments": 6,
+          "reactions": 0,
+          "created_at": "2026-12-03T20:46:30Z",
+          "updated_at": "2026-12-09T18:18:13Z",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ]
+        },
+        {
+          "number": 5357,
+          "title": "fix(c/cpp): seed preproc_else/elif as parallel reachability entries",
+          "url": "https://github.com/Graphify-Labs/graphify/issues/5357",
+          "state": "closed",
+          "comments": 6,
+          "reactions": 0,
+          "created_at": "2026-11-20T08:51:43Z",
+          "updated_at": "2026-12-10T08:44:38Z",
+          "labels": []
+        },
+        {
+          "number": 5074,
+          "title": "graphify watch on Linux: .graphifyignore'd directories still get inotify watches (max_user_watches exhaustion)",
+          "url": "https://github.com/Graphify-Labs/graphify/issues/5074",
+          "state": "closed",
+          "comments": 4,
+          "reactions": 0,
+          "created_at": "2026-11-07T04:46:51Z",
+          "updated_at": "2026-11-09T17:09:13Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 74.9,
+        "stage": "probe-this-week",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 9.9,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 14.0,
+          "creator_fit": 2.0,
+          "open_surface": 8.0,
+          "novelty": 8.0,
+          "saturation_penalty": 10.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps",
+          "high saturation risk"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "NeoLabHQ/context-engineering-kit",
+        "name": "context-engineering-kit",
+        "owner": "NeoLabHQ",
+        "description": "Hand-crafted Claude Code Skills focused on improving agent results quality. Compatible with OpenCode, Cursor, Antigravity, Gemini CLI, and others. Includes CodeRabbit open-source alternative.",
+        "url": "https://github.com/NeoLabHQ/context-engineering-kit",
+        "stars": 1907,
+        "forks": 168,
+        "open_issues": 9,
+        "language": "TypeScript",
+        "topics": [
+          "agent",
+          "ai",
+          "claude",
+          "cline",
+          "coderabbit",
+          "cursor",
+          "llm",
+          "marketplace",
+          "opencode",
+          "windsurf"
+        ],
+        "created_at": "2025-11-13T23:23:04Z",
+        "pushed_at": "2026-12-12T23:28:48Z",
+        "query_label": "context-engineering"
+      },
+      "issues": [],
+      "issue_error": "",
+      "radar": {
+        "score": 74.4,
+        "stage": "probe-this-week",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 24.1,
+          "freshness": 9.2,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 14.0,
+          "creator_fit": 0.0,
+          "open_surface": 4.0,
+          "novelty": 5.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "no issue sample collected"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "bytedance/deer-flow",
+        "name": "deer-flow",
+        "owner": "bytedance",
+        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+        "url": "https://github.com/bytedance/deer-flow",
+        "stars": 86695,
+        "forks": 12341,
+        "open_issues": 1139,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "agentic",
+          "agentic-framework",
+          "agentic-workflow",
+          "ai",
+          "ai-agents",
+          "deep-research",
+          "harness",
+          "langchain",
+          "langgraph",
+          "langmanus",
+          "llm",
+          "multi-agent",
+          "nodejs",
+          "podcast",
+          "python",
+          "superagent",
+          "typescript"
+        ],
+        "created_at": "2025-05-07T02:50:19Z",
+        "pushed_at": "2026-12-22T06:56:00Z",
+        "query_label": "agent-skills"
+      },
+      "issues": [
+        {
+          "number": 9243,
+          "title": "[extension] OpenDocKit document conversion for legacy Office, Hangul, OpenDocument and mail uploads",
+          "url": "https://github.com/bytedance/deer-flow/issues/9243",
+          "state": "closed",
+          "comments": 14,
+          "reactions": 0,
+          "created_at": "2026-12-13T10:18:40Z",
+          "updated_at": "2026-12-20T13:07:33Z",
+          "labels": [
+            "extension"
+          ]
+        },
+        {
+          "number": 9328,
+          "title": "[Extension Proposal] Opt-in AnySearch web search and content retrieval provider",
+          "url": "https://github.com/bytedance/deer-flow/issues/9328",
+          "state": "closed",
+          "comments": 11,
+          "reactions": 0,
+          "created_at": "2026-12-15T09:24:35Z",
+          "updated_at": "2026-12-22T05:48:11Z",
+          "labels": [
+            "extension"
+          ]
+        },
+        {
+          "number": 9332,
+          "title": "[RFC] Cloud-Native Always-On Bots via Dedicated Sandbox Units with Single-Writer SQLite (Alongside Traditional Threads)",
+          "url": "https://github.com/bytedance/deer-flow/issues/9332",
+          "state": "open",
+          "comments": 11,
+          "reactions": 0,
+          "created_at": "2026-12-15T10:53:43Z",
+          "updated_at": "2026-12-20T07:23:17Z",
+          "labels": [
+            "RFC",
+            "P1"
+          ]
+        },
+        {
+          "number": 9270,
+          "title": "[RFC] Shared sandbox control plane, provider consolidation, and ecosystem packaging",
+          "url": "https://github.com/bytedance/deer-flow/issues/9270",
+          "state": "open",
+          "comments": 9,
+          "reactions": 3,
+          "created_at": "2026-12-14T03:51:38Z",
+          "updated_at": "2026-12-21T13:40:21Z",
+          "labels": [
+            "enhancement",
+            "RFC",
+            "area:sandbox"
+          ]
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 74.0,
+        "stage": "probe-this-week",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 12.0,
+          "creator_fit": 2.0,
+          "open_surface": 8.0,
+          "novelty": 5.0,
+          "saturation_penalty": 6.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "tigicion/dao-code",
+        "name": "dao-code",
+        "owner": "tigicion",
+        "description": "Open-source TypeScript terminal coding agent for DeepSeek-V4 — builds on DeepSeek's strong price-performance and ultra-cheap cache pricing, engineering byte-stable prefixes and cache-reusing forks so cross-session memory and a continuous self-correction layer add almost no token cost; 1M context, Skills/MCP/Hooks, Claude Code config compatible.",
+        "url": "https://github.com/tigicion/dao-code",
+        "stars": 607,
+        "forks": 25,
+        "open_issues": 13,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agent",
+          "cli",
+          "coding-agent",
+          "deepseek",
+          "llm",
+          "terminal",
+          "typescript"
+        ],
+        "created_at": "2026-06-08T08:10:42Z",
+        "pushed_at": "2026-12-20T01:26:06Z",
+        "query_label": "context-engineering"
+      },
+      "issues": [
+        {
+          "number": 35,
+          "title": "[Security] 请求开启私密漏洞上报（Private Vulnerability Reporting）或提供安全联系邮箱",
+          "url": "https://github.com/tigicion/dao-code/issues/35",
+          "state": "open",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-12-14T09:04:44Z",
+          "updated_at": "2026-12-14T09:04:44Z",
+          "labels": [
+            "enhancement"
+          ]
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 74.0,
+        "stage": "probe-this-week",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 19.5,
+          "freshness": 9.8,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 14.0,
+          "creator_fit": 0.0,
+          "open_surface": 4.6,
+          "novelty": 8.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "0x4m4/hexstrike-ai",
+        "name": "hexstrike-ai",
+        "owner": "0x4m4",
+        "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+        "url": "https://github.com/0x4m4/hexstrike-ai",
+        "stars": 16305,
+        "forks": 3347,
+        "open_issues": 142,
+        "language": "Python",
+        "topics": [
+          "0x4m4",
+          "ai",
+          "ai-agents",
+          "ai-cybersecurity",
+          "ai-hacking",
+          "ai-penetration-testing",
+          "ai-security-tool",
+          "artificial-intelligence",
+          "ctf-tools",
+          "generative-ai",
+          "hexstrike",
+          "kali-linux",
+          "kali-tools",
+          "llm",
+          "llm-integration",
+          "mcp",
+          "mcp-server",
+          "mcp-tools",
+          "pentesting",
+          "pentesting-tools"
+        ],
+        "created_at": "2025-07-10T17:53:18Z",
+        "pushed_at": "2026-08-03T14:33:09Z",
+        "query_label": "mcp-tools"
+      },
+      "issues": [
+        {
+          "number": 304,
+          "title": "pyproject.toml",
+          "url": "https://github.com/0x4m4/hexstrike-ai/issues/304",
+          "state": "open",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-12-05T18:59:10Z",
+          "updated_at": "2026-12-05T19:00:46Z",
+          "labels": []
+        },
+        {
+          "number": 310,
+          "title": "Grok Imagine NSFW 限制與替代方案：2027年4款付費門檻與隱私比較",
+          "url": "https://github.com/0x4m4/hexstrike-ai/issues/310",
+          "state": "closed",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-12-17T18:30:14Z",
+          "updated_at": "2026-12-17T18:33:56Z",
+          "labels": []
+        },
+        {
+          "number": 303,
+          "title": "Security issue - request for a private disclosure channel",
+          "url": "https://github.com/0x4m4/hexstrike-ai/issues/303",
+          "state": "open",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-12-01T09:02:46Z",
+          "updated_at": "2026-12-01T09:02:46Z",
+          "labels": []
+        },
+        {
+          "number": 312,
+          "title": "Three CTF API endpoints return HTTP 500 due to incompatible CTFChallenge constructor",
+          "url": "https://github.com/0x4m4/hexstrike-ai/issues/312",
+          "state": "open",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-12-20T09:00:28Z",
+          "updated_at": "2026-12-20T17:29:03Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 73.0,
+        "stage": "probe-this-week",
+        "angle": "Build an MCP registry, security checker, config generator, or compatibility layer.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 0.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 3.0,
+          "extensibility": 12.0,
+          "creator_fit": 2.0,
+          "open_surface": 8.0,
+          "novelty": 5.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem"
+        ],
+        "top_issues": [
+          {
+            "number": 303,
+            "title": "Security issue - request for a private disclosure channel",
+            "url": "https://github.com/0x4m4/hexstrike-ai/issues/303",
+            "state": "open",
+            "comments": 0,
+            "reactions": 0,
+            "created_at": "2026-12-01T09:02:46Z",
+            "updated_at": "2026-12-01T09:02:46Z",
+            "labels": []
+          }
+        ]
+      }
+    },
+    {
+      "repo": {
+        "full_name": "jeecgboot/JeecgBoot",
+        "name": "JeecgBoot",
+        "owner": "jeecgboot",
+        "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
+        "url": "https://github.com/jeecgboot/JeecgBoot",
+        "stars": 48856,
+        "forks": 16210,
+        "open_issues": 20,
+        "language": "Java",
+        "topics": [
+          "activiti",
+          "agent",
+          "ai",
+          "antd",
+          "claude-code",
+          "cli",
+          "codegenerator",
+          "codex",
+          "flowable",
+          "langchain4j",
+          "llm",
+          "low-code",
+          "mcp",
+          "mybatis-plus",
+          "rag",
+          "skills",
+          "spring-ai",
+          "springboot",
+          "springcloud",
+          "vue3"
+        ],
+        "created_at": "2018-11-26T10:40:00Z",
+        "pushed_at": "2026-12-02T12:09:14Z",
+        "query_label": "codex-skills"
+      },
+      "issues": [
+        {
+          "number": 9920,
+          "title": "jeecgboot-vue3/src/api/sys/user.ts的thirdLogin方法tenantId逻辑错误",
+          "url": "https://github.com/jeecgboot/JeecgBoot/issues/9920",
+          "state": "closed",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-11-13T01:57:28Z",
+          "updated_at": "2026-11-27T10:42:11Z",
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 9921,
+          "title": "jeecgboot-vue3/src/views/sys/login/OAuth2Login.vue的doOAuth2Login",
+          "url": "https://github.com/jeecgboot/JeecgBoot/issues/9921",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-11-13T09:01:50Z",
+          "updated_at": "2026-11-27T10:42:07Z",
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 9932,
+          "title": "online表单主键生成策略配置",
+          "url": "https://github.com/jeecgboot/JeecgBoot/issues/9932",
+          "state": "open",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-12-05T23:27:07Z",
+          "updated_at": "2026-12-11T16:07:12Z",
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 9923,
+          "title": "SSE5分钟异常断开",
+          "url": "https://github.com/jeecgboot/JeecgBoot/issues/9923",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-11-15T01:55:43Z",
+          "updated_at": "2026-12-18T11:07:51Z",
+          "labels": [
+            "bug"
+          ]
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 72.7,
+        "stage": "probe-this-week",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 8.4,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 14.0,
+          "creator_fit": 0.0,
+          "open_surface": 5.3,
+          "novelty": 2.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "Datus-ai/Datus-agent",
+        "name": "Datus-agent",
+        "owner": "Datus-ai",
+        "description": "The Future of Data Engineering — A CLI SQL client for the modern data stack, enabling AI-native context engineering for data.",
+        "url": "https://github.com/Datus-ai/Datus-agent",
+        "stars": 1988,
+        "forks": 299,
+        "open_issues": 48,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2025-07-04T15:43:40Z",
+        "pushed_at": "2026-12-22T08:25:28Z",
+        "query_label": "agent-native-cli"
+      },
+      "issues": [
+        {
+          "number": 1818,
+          "title": "[Bug]: Investigate resource cleanup and connection lease retention when chat sessions are interrupted or cancelled",
+          "url": "https://github.com/Datus-ai/Datus-agent/issues/1818",
+          "state": "closed",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-12-16T10:09:20Z",
+          "updated_at": "2026-12-17T06:25:13Z",
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 1673,
+          "title": "[Bug]: Semantic model reconciliation and draft startup can deadlock the backend",
+          "url": "https://github.com/Datus-ai/Datus-agent/issues/1673",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-20T07:49:38Z",
+          "updated_at": "2026-11-20T07:51:34Z",
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 1819,
+          "title": "[Bug]: SQL lineage digest cache retains deleted source paths across projects",
+          "url": "https://github.com/Datus-ai/Datus-agent/issues/1819",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-12-16T10:22:00Z",
+          "updated_at": "2026-12-16T13:41:41Z",
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 1817,
+          "title": "[Bug]: Repeated get_session_info() reads retain SQLite descriptors until cyclic GC runs",
+          "url": "https://github.com/Datus-ai/Datus-agent/issues/1817",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-12-16T10:09:15Z",
+          "updated_at": "2026-12-17T03:11:43Z",
+          "labels": [
+            "bug"
+          ]
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 72.5,
+        "stage": "probe-this-week",
+        "angle": "Build an agent-native CLI wrapper with JSON output, examples, and deterministic workflows.",
+        "scores": {
+          "heat": 24.7,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 8.0,
+          "creator_fit": 0.0,
+          "open_surface": 6.8,
+          "novelty": 5.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "JuliusBrussee/caveman",
+        "name": "caveman",
+        "owner": "JuliusBrussee",
+        "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+        "url": "https://github.com/JuliusBrussee/caveman",
+        "stars": 128153,
+        "forks": 7517,
+        "open_issues": 195,
+        "language": "Go",
+        "topics": [
+          "ai",
+          "anthropic",
+          "caveman",
+          "claude",
+          "claude-code",
+          "llm",
+          "meme",
+          "prompt-engineering",
+          "skill",
+          "tokens"
+        ],
+        "created_at": "2026-04-04T10:03:00Z",
+        "pushed_at": "2026-12-16T05:14:27Z",
+        "query_label": "agent-skills"
+      },
+      "issues": [
+        {
+          "number": 1494,
+          "title": "middleware-python nightly canary is failing",
+          "url": "https://github.com/JuliusBrussee/caveman/issues/1494",
+          "state": "closed",
+          "comments": 20,
+          "reactions": 0,
+          "created_at": "2026-11-07T04:21:12Z",
+          "updated_at": "2026-11-23T05:09:32Z",
+          "labels": []
+        },
+        {
+          "number": 1522,
+          "title": "Same filewrap.go:35 panic from a second trigger: a tool result `{\"exit_code\":N,\"output\":\"\\n\"}` silently kills the proxy and the session never recovers",
+          "url": "https://github.com/JuliusBrussee/caveman/issues/1522",
+          "state": "closed",
+          "comments": 5,
+          "reactions": 0,
+          "created_at": "2026-11-12T13:53:15Z",
+          "updated_at": "2026-11-23T05:09:30Z",
+          "labels": []
+        },
+        {
+          "number": 1706,
+          "title": "middleware-python nightly canary is failing",
+          "url": "https://github.com/JuliusBrussee/caveman/issues/1706",
+          "state": "open",
+          "comments": 5,
+          "reactions": 0,
+          "created_at": "2026-12-17T04:22:10Z",
+          "updated_at": "2026-12-22T04:22:10Z",
+          "labels": []
+        },
+        {
+          "number": 1519,
+          "title": "Independent benchmark of caveman v4.0.1 in Claude Code, and a SessionStart side effect worth knowing about",
+          "url": "https://github.com/JuliusBrussee/caveman/issues/1519",
+          "state": "open",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-11-12T11:44:04Z",
+          "updated_at": "2026-11-20T11:43:13Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 71.5,
+        "stage": "probe-this-week",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 9.5,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 13.0,
+          "creator_fit": 0.0,
+          "open_surface": 8.0,
+          "novelty": 8.0,
+          "saturation_penalty": 10.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps",
+          "high saturation risk"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "Helvesec/rmux",
+        "name": "rmux",
+        "owner": "Helvesec",
+        "description": "Universal Rust multiplexer with a typed SDK — drive any CLI or TUI app from code. Native on Linux, macOS, and Windows.",
+        "url": "https://github.com/Helvesec/rmux",
+        "stars": 2732,
+        "forks": 174,
+        "open_issues": 13,
+        "language": "Rust",
+        "topics": [
+          "agent",
+          "ai",
+          "cli",
+          "linux",
+          "macos",
+          "multiplexer",
+          "multiplexers",
+          "powershell",
+          "ratatui",
+          "rust",
+          "terminal",
+          "tokio",
+          "windows"
+        ],
+        "created_at": "2026-05-15T15:22:10Z",
+        "pushed_at": "2026-12-05T00:38:48Z",
+        "query_label": "agent-native-cli"
+      },
+      "issues": [
+        {
+          "number": 276,
+          "title": "Server keeps ~300-400 MB footprint after heavy pane output, even with the sessions gone",
+          "url": "https://github.com/Helvesec/rmux/issues/276",
+          "state": "open",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-12-07T05:38:08Z",
+          "updated_at": "2026-12-07T07:15:30Z",
+          "labels": []
+        },
+        {
+          "number": 264,
+          "title": "Abandoned?",
+          "url": "https://github.com/Helvesec/rmux/issues/264",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-26T01:38:38Z",
+          "updated_at": "2026-11-27T13:47:46Z",
+          "labels": []
+        },
+        {
+          "number": 259,
+          "title": "SIXEL works via passthrough, but terminal capability queries aren't forwarded – yazi falls back to chafa with 0x0 size",
+          "url": "https://github.com/Helvesec/rmux/issues/259",
+          "state": "open",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-18T23:09:19Z",
+          "updated_at": "2026-12-01T21:17:04Z",
+          "labels": []
+        },
+        {
+          "number": 258,
+          "title": "Control mode: `%output` inside a `%begin`/`%end` block, and one block for a `;` list",
+          "url": "https://github.com/Helvesec/rmux/issues/258",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-17T22:33:23Z",
+          "updated_at": "2026-12-01T21:16:51Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 70.2,
+        "stage": "probe-this-week",
+        "angle": "Build an agent-native CLI wrapper with JSON output, examples, and deterministic workflows.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 8.6,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 6.0,
+          "creator_fit": 0.0,
+          "open_surface": 4.6,
+          "novelty": 8.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "HKUDS/CLI-Anything",
+        "name": "CLI-Anything",
+        "owner": "HKUDS",
+        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "stars": 75259,
+        "forks": 6795,
+        "open_issues": 444,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-03-08T13:52:57Z",
+        "pushed_at": "2026-11-20T10:05:15Z",
+        "query_label": "agent-native-cli"
+      },
+      "issues": [
+        {
+          "number": 817,
+          "title": "Mermaid CLI prints a raw Python traceback instead of a clean error when no project is open",
+          "url": "https://github.com/HKUDS/CLI-Anything/issues/817",
+          "state": "open",
+          "comments": 3,
+          "reactions": 0,
+          "created_at": "2026-12-07T13:48:17Z",
+          "updated_at": "2026-12-09T02:12:53Z",
+          "labels": []
+        },
+        {
+          "number": 707,
+          "title": "[Wishlist] DaVinci Resolve",
+          "url": "https://github.com/HKUDS/CLI-Anything/issues/707",
+          "state": "open",
+          "comments": 2,
+          "reactions": 0,
+          "created_at": "2026-11-25T00:04:21Z",
+          "updated_at": "2026-11-26T04:04:57Z",
+          "labels": []
+        },
+        {
+          "number": 641,
+          "title": "[Feature]: API-backed targets (closed-source / SaaS software with a public REST API)",
+          "url": "https://github.com/HKUDS/CLI-Anything/issues/641",
+          "state": "open",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-08T23:13:58Z",
+          "updated_at": "2026-11-18T11:23:50Z",
+          "labels": []
+        },
+        {
+          "number": 726,
+          "title": "[Bug]: cli-hub uninstall cc-switch reports success but leaves the package installed",
+          "url": "https://github.com/HKUDS/CLI-Anything/issues/726",
+          "state": "open",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-26T01:59:45Z",
+          "updated_at": "2026-11-27T01:02:09Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 69.9,
+        "stage": "probe-this-week",
+        "angle": "Build an agent-native CLI wrapper with JSON output, examples, and deterministic workflows.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 7.4,
+          "velocity_proxy": 18.0,
+          "issue_demand": 3.5,
+          "extensibility": 6.0,
+          "creator_fit": 0.0,
+          "open_surface": 8.0,
+          "novelty": 8.0,
+          "saturation_penalty": 6.0
+        },
+        "signals": [
+          "large existing audience",
+          "strong stars-per-day proxy",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": [
+          {
+            "number": 641,
+            "title": "[Feature]: API-backed targets (closed-source / SaaS software with a public REST API)",
+            "url": "https://github.com/HKUDS/CLI-Anything/issues/641",
+            "state": "open",
+            "comments": 1,
+            "reactions": 0,
+            "created_at": "2026-11-08T23:13:58Z",
+            "updated_at": "2026-11-18T11:23:50Z",
+            "labels": []
+          }
+        ]
+      }
+    },
+    {
+      "repo": {
+        "full_name": "farion1231/cc-switch",
+        "name": "cc-switch",
+        "owner": "farion1231",
+        "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+        "url": "https://github.com/farion1231/cc-switch",
+        "stars": 163117,
+        "forks": 10585,
+        "open_issues": 818,
+        "language": "Rust",
+        "topics": [
+          "ai-tools",
+          "claude-code",
+          "codex",
+          "deepseek-harness",
+          "desktop-app",
+          "grok",
+          "grokbuild",
+          "hermes",
+          "kimi-code",
+          "mcp",
+          "open-source",
+          "opencode",
+          "pi",
+          "provider-management",
+          "rust",
+          "skills",
+          "skills-management",
+          "tauri",
+          "wsl-support"
+        ],
+        "created_at": "2025-08-04T14:16:16Z",
+        "pushed_at": "2026-12-22T08:27:23Z",
+        "query_label": "claude-code-skills"
+      },
+      "issues": [
+        {
+          "number": 9379,
+          "title": "[Bug][Codex][4.0.28] 开启「保留官方登录」后第三方供应商必 400：requires_openai_auth=true 使 Codex 发出首方专属请求形态（unified_exec / previous_response_id）",
+          "url": "https://github.com/farion1231/cc-switch/issues/9379",
+          "state": "closed",
+          "comments": 12,
+          "reactions": 1,
+          "created_at": "2026-11-10T05:01:35Z",
+          "updated_at": "2026-11-11T03:55:04Z",
+          "labels": []
+        },
+        {
+          "number": 10428,
+          "title": "WorkBuddy最新版本账号切换功能失效",
+          "url": "https://github.com/farion1231/cc-switch/issues/10428",
+          "state": "closed",
+          "comments": 12,
+          "reactions": 0,
+          "created_at": "2026-12-09T13:39:56Z",
+          "updated_at": "2026-12-10T11:32:34Z",
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 9340,
+          "title": "[Bug][Codex] v4.0.28 开启统一会话历史后，使用 OpenAI Official 仍提示「模型提供商不匹配」",
+          "url": "https://github.com/farion1231/cc-switch/issues/9340",
+          "state": "open",
+          "comments": 9,
+          "reactions": 1,
+          "created_at": "2026-11-09T03:39:22Z",
+          "updated_at": "2026-12-08T07:28:48Z",
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 9670,
+          "title": "无法识别gpt最新模型",
+          "url": "https://github.com/farion1231/cc-switch/issues/9670",
+          "state": "closed",
+          "comments": 9,
+          "reactions": 0,
+          "created_at": "2026-11-17T23:19:38Z",
+          "updated_at": "2026-11-18T09:13:06Z",
+          "labels": [
+            "enhancement"
+          ]
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 68.0,
+        "stage": "probe-this-week",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 10.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 12.0,
+          "creator_fit": 0.0,
+          "open_surface": 8.0,
+          "novelty": 5.0,
+          "saturation_penalty": 10.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "high saturation risk"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "Meirtz/Awesome-Context-Engineering",
+        "name": "Awesome-Context-Engineering",
+        "owner": "Meirtz",
+        "description": " 🔥 Comprehensive survey on Context Engineering: from prompt engineering to production-grade AI systems. hundreds of papers, frameworks, and  implementation guides for LLMs and AI agents.",
+        "url": "https://github.com/Meirtz/Awesome-Context-Engineering",
+        "stars": 3357,
+        "forks": 316,
+        "open_issues": 97,
+        "language": "",
+        "topics": [
+          "agent",
+          "agentic-ai",
+          "agi",
+          "awesome-list",
+          "cognitive-science",
+          "context-engineering",
+          "llm",
+          "rag"
+        ],
+        "created_at": "2025-07-02T17:46:03Z",
+        "pushed_at": "2026-05-28T05:40:26Z",
+        "query_label": "prompt-systems"
+      },
+      "issues": [],
+      "issue_error": "",
+      "radar": {
+        "score": 67.0,
+        "stage": "probe-this-week",
+        "angle": "Build a local context, memory, or compression add-on for coding agents.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 0.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 11.0,
+          "creator_fit": 0.0,
+          "open_surface": 8.0,
+          "novelty": 5.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "no issue sample collected"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "dontriskit/awesome-ai-system-prompts",
+        "name": "awesome-ai-system-prompts",
+        "owner": "dontriskit",
+        "description": "🧠 Curated collection of system prompts for top AI tools. Perfect for AI agent builders and prompt engineers. Incuding: ChatGPT, Claude, Perplexity, Manus, Claude-Code, Loveable, v0, Grok, same new, windsurf, notion, and MetaAI. ",
+        "url": "https://github.com/dontriskit/awesome-ai-system-prompts",
+        "stars": 6344,
+        "forks": 917,
+        "open_issues": 30,
+        "language": "TypeScript",
+        "topics": [],
+        "created_at": "2025-03-05T18:35:07Z",
+        "pushed_at": "2026-09-29T20:38:31Z",
+        "query_label": "prompt-systems"
+      },
+      "issues": [],
+      "issue_error": "",
+      "radar": {
+        "score": 66.0,
+        "stage": "probe-this-week",
+        "angle": "Build a narrow companion tool that solves one recurring issue outside the upstream roadmap.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 3.1,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 9.0,
+          "creator_fit": 0.0,
+          "open_surface": 6.0,
+          "novelty": 5.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "no issue sample collected"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "Nutlope/hallmark",
+        "name": "hallmark",
+        "owner": "Nutlope",
+        "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+        "url": "https://github.com/Nutlope/hallmark",
+        "stars": 71980,
+        "forks": 4181,
+        "open_issues": 99,
+        "language": "CSS",
+        "topics": [],
+        "created_at": "2026-04-27T20:47:10Z",
+        "pushed_at": "2026-11-11T11:56:16Z",
+        "query_label": "claude-code-skills"
+      },
+      "issues": [
+        {
+          "number": 136,
+          "title": "G",
+          "url": "https://github.com/Nutlope/hallmark/issues/136",
+          "state": "closed",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-08T10:32:23Z",
+          "updated_at": "2026-11-10T18:18:08Z",
+          "labels": []
+        },
+        {
+          "number": 137,
+          "title": "feat(sloplint): flag keyboard focus that lands off-screen at mobile widths",
+          "url": "https://github.com/Nutlope/hallmark/issues/137",
+          "state": "open",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-08T19:25:32Z",
+          "updated_at": "2026-11-16T12:29:26Z",
+          "labels": []
+        },
+        {
+          "number": 135,
+          "title": "sloplint --kept misses removed page links when another page retains the same href",
+          "url": "https://github.com/Nutlope/hallmark/issues/135",
+          "state": "open",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-07T13:18:45Z",
+          "updated_at": "2026-11-16T12:39:32Z",
+          "labels": []
+        },
+        {
+          "number": 156,
+          "title": "Audit and redesign have no way to render an app that sits behind a sign-in",
+          "url": "https://github.com/Nutlope/hallmark/issues/156",
+          "state": "open",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-11-28T10:06:05Z",
+          "updated_at": "2026-12-04T04:49:34Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 65.7,
+        "stage": "probe-this-week",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 6.7,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 4.0,
+          "creator_fit": 2.0,
+          "open_surface": 8.0,
+          "novelty": 8.0,
+          "saturation_penalty": 6.0
+        },
+        "signals": [
+          "large existing audience",
+          "strong stars-per-day proxy",
+          "young enough for ecosystem gaps"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "wquguru/harness-books",
+        "name": "harness-books",
+        "owner": "wquguru",
+        "description": "Harness engineering in two books: constraints, query loops, context governance and multi-agent verification in Claude Code and Codex. harness-books.agentway.dev",
+        "url": "https://github.com/wquguru/harness-books",
+        "stars": 3298,
+        "forks": 397,
+        "open_issues": 6,
+        "language": "Python",
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "ai-engineering",
+          "claude-code",
+          "codex",
+          "context-engineering",
+          "developer-tools",
+          "llm",
+          "prompt-engineering"
+        ],
+        "created_at": "2026-04-01T04:30:32Z",
+        "pushed_at": "2026-04-19T03:01:21Z",
+        "query_label": "context-engineering"
+      },
+      "issues": [],
+      "issue_error": "",
+      "radar": {
+        "score": 65.4,
+        "stage": "probe-this-week",
+        "angle": "Build a local context, memory, or compression add-on for coding agents.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 0.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 11.0,
+          "creator_fit": 0.0,
+          "open_surface": 3.4,
+          "novelty": 8.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps",
+          "no issue sample collected"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "repowise-dev/claude-code-prompts",
+        "name": "claude-code-prompts",
+        "owner": "repowise-dev",
+        "description": "Independently authored prompt templates for AI coding agents — system prompts, tool prompts, agent delegation, memory management, and multi-agent coordination. Informed by studying Claude Code.",
+        "url": "https://github.com/repowise-dev/claude-code-prompts",
+        "stars": 1254,
+        "forks": 391,
+        "open_issues": 1,
+        "language": "",
+        "topics": [
+          "ai-coding-agent",
+          "ai-tools",
+          "anthropic-claude",
+          "claude-code",
+          "claude-code-prompts",
+          "claude-code-system-prompt",
+          "claude-prompts",
+          "coding-assistant",
+          "cursor-skills",
+          "llm-prompts",
+          "multi-agent",
+          "prompt-engineering",
+          "prompt-templates",
+          "system-prompt"
+        ],
+        "created_at": "2026-04-01T06:59:09Z",
+        "pushed_at": "2026-05-11T16:20:18Z",
+        "query_label": "prompt-systems"
+      },
+      "issues": [],
+      "issue_error": "",
+      "radar": {
+        "score": 65.0,
+        "stage": "content-first",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 23.8,
+          "freshness": 0.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 14.0,
+          "creator_fit": 0.0,
+          "open_surface": 1.2,
+          "novelty": 8.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps",
+          "no issue sample collected"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "Windy3f3f3f3f/how-claude-code-works",
+        "name": "how-claude-code-works",
+        "owner": "Windy3f3f3f3f",
+        "description": "Deep dive into Claude Code internals — architecture, agent loop, context engineering, and more. / 深入解析 Claude Code 源码：架构、Agent 循环、上下文工程、工具系统等",
+        "url": "https://github.com/Windy3f3f3f3f/how-claude-code-works",
+        "stars": 3879,
+        "forks": 728,
+        "open_issues": 0,
+        "language": "",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "anthropic",
+          "architecture",
+          "claude",
+          "claude-code",
+          "coding-agent",
+          "deep-dive",
+          "llm",
+          "source-code-analysis"
+        ],
+        "created_at": "2026-03-31T12:25:40Z",
+        "pushed_at": "2026-11-29T23:42:53Z",
+        "query_label": "context-engineering"
+      },
+      "issues": [],
+      "issue_error": "",
+      "radar": {
+        "score": 64.2,
+        "stage": "content-first",
+        "angle": "Build a local context, memory, or compression add-on for coding agents.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 8.2,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 5.0,
+          "creator_fit": 0.0,
+          "open_surface": 0.0,
+          "novelty": 8.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "recently active",
+          "strong stars-per-day proxy",
+          "young enough for ecosystem gaps",
+          "no issue sample collected"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "humanlayer/advanced-context-engineering-for-coding-agents",
+        "name": "advanced-context-engineering-for-coding-agents",
+        "owner": "humanlayer",
+        "description": "",
+        "url": "https://github.com/humanlayer/advanced-context-engineering-for-coding-agents",
+        "stars": 2881,
+        "forks": 226,
+        "open_issues": 4,
+        "language": "",
+        "topics": [],
+        "created_at": "2025-08-29T17:55:00Z",
+        "pushed_at": "2026-10-16T00:22:05Z",
+        "query_label": "context-engineering"
+      },
+      "issues": [],
+      "issue_error": "",
+      "radar": {
+        "score": 63.2,
+        "stage": "content-first",
+        "angle": "Build a local context, memory, or compression add-on for coding agents.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 4.4,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 8.0,
+          "creator_fit": 0.0,
+          "open_surface": 2.8,
+          "novelty": 5.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "no issue sample collected"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "IsHexx/system-prompts-and-models-of-ai-tools-chinese",
+        "name": "system-prompts-and-models-of-ai-tools-chinese",
+        "owner": "IsHexx",
+        "description": "AI编程工具中文提示词合集，包含Cursor、Devin、VSCode Agent等多种AI编程工具的提示词，为中文开发者提供AI辅助编程参考资源。持续更新中文编程Rules和最新AI编程提示词。",
+        "url": "https://github.com/IsHexx/system-prompts-and-models-of-ai-tools-chinese",
+        "stars": 1287,
+        "forks": 213,
+        "open_issues": 1,
+        "language": "",
+        "topics": [],
+        "created_at": "2025-04-25T02:28:40Z",
+        "pushed_at": "2026-10-15T02:00:50Z",
+        "query_label": "prompt-systems"
+      },
+      "issues": [],
+      "issue_error": "",
+      "radar": {
+        "score": 60.9,
+        "stage": "content-first",
+        "angle": "Build a narrow companion tool that solves one recurring issue outside the upstream roadmap.",
+        "scores": {
+          "heat": 23.3,
+          "freshness": 4.3,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 9.0,
+          "creator_fit": 0.0,
+          "open_surface": 1.2,
+          "novelty": 5.0,
+          "saturation_penalty": 0.0
+        },
+        "signals": [
+          "large existing audience",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "no issue sample collected"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "x1xhlol/system-prompts-and-models-of-ai-tools",
+        "name": "system-prompts-and-models-of-ai-tools",
+        "owner": "x1xhlol",
+        "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
+        "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
+        "stars": 145257,
+        "forks": 34548,
+        "open_issues": 157,
+        "language": "",
+        "topics": [
+          "ai",
+          "bolt",
+          "cluely",
+          "copilot",
+          "cursor",
+          "cursorai",
+          "devin",
+          "github-copilot",
+          "lovable",
+          "open-source",
+          "perplexity",
+          "replit",
+          "system-prompts",
+          "trae",
+          "trae-ai",
+          "trae-ide",
+          "v0",
+          "vscode",
+          "windsurf",
+          "windsurf-ai"
+        ],
+        "created_at": "2025-03-05T16:38:29Z",
+        "pushed_at": "2026-10-12T15:19:01Z",
+        "query_label": "prompt-systems"
+      },
+      "issues": [
+        {
+          "number": 507,
+          "title": "Tondih",
+          "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/issues/507",
+          "state": "open",
+          "comments": 1,
+          "reactions": 0,
+          "created_at": "2026-12-04T23:59:45Z",
+          "updated_at": "2026-12-05T00:00:12Z",
+          "labels": []
+        },
+        {
+          "number": 506,
+          "title": "Guys! No Hark or Grok Bot sys prompt?",
+          "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/issues/506",
+          "state": "open",
+          "comments": 0,
+          "reactions": 0,
+          "created_at": "2026-11-13T12:23:42Z",
+          "updated_at": "2026-11-13T12:23:42Z",
+          "labels": []
+        }
+      ],
+      "issue_error": "",
+      "radar": {
+        "score": 59.2,
+        "stage": "content-first",
+        "angle": "Build a narrow companion tool that solves one recurring issue outside the upstream roadmap.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 4.2,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 9.0,
+          "creator_fit": 0.0,
+          "open_surface": 8.0,
+          "novelty": 5.0,
+          "saturation_penalty": 10.0
+        },
+        "signals": [
+          "large existing audience",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "high saturation risk"
+        ],
+        "top_issues": []
+      }
+    },
+    {
+      "repo": {
+        "full_name": "multica-ai/andrej-karpathy-skills",
+        "name": "andrej-karpathy-skills",
+        "owner": "multica-ai",
+        "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+        "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+        "stars": 242550,
+        "forks": 24155,
+        "open_issues": 142,
+        "language": "",
+        "topics": [],
+        "created_at": "2026-01-27T03:53:13Z",
+        "pushed_at": "2026-04-20T10:05:04Z",
+        "query_label": "claude-code-skills"
+      },
+      "issues": [],
+      "issue_error": "",
+      "radar": {
+        "score": 57.0,
+        "stage": "content-first",
+        "angle": "Build a cross-agent skill index, installer, or quality benchmark around this ecosystem.",
+        "scores": {
+          "heat": 25.0,
+          "freshness": 0.0,
+          "velocity_proxy": 18.0,
+          "issue_demand": 0.0,
+          "extensibility": 8.0,
+          "creator_fit": 0.0,
+          "open_surface": 8.0,
+          "novelty": 8.0,
+          "saturation_penalty": 10.0
+        },
+        "signals": [
+          "large existing audience",
+          "strong stars-per-day proxy",
+          "extension-shaped ecosystem",
+          "young enough for ecosystem gaps",
+          "high saturation risk",
+          "no issue sample collected"
+        ],
+        "top_issues": []
+      }
+    }
+  ]
+}
